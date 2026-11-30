@@ -1,5 +1,5 @@
 # Macro inputs. Every value carries a source. Update when CBK publishes new auction results.
-as_of: "2026-11-11"
+as_of: "2026-11-26"
 
 risk_free:
   tbill_91d: {value: 0.08750, as_of: "2026-11-05", source: "https://www.centralbank.go.ke/uploads/91_day_historical_treasury_bill_results/2027542524_RESULTS%202707-091%202681-182%202636-364%20DATED%2009-11-2026.pdf", note: "CBK release 2026-11-05; issue date 2026-11-09"}
