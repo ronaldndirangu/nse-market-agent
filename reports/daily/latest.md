@@ -1,4 +1,4 @@
-# NSE daily brief: 2026-12-01
+# NSE daily brief: 2026-12-02
 
 > **Not financial advice.** This report is generated automatically from public data and fixed rules. It is not financial advice, an offer, or a recommendation to buy or sell any security. Figures can be wrong or stale. Verify everything against company filings and consult a licensed adviser before investing.
 
@@ -6,7 +6,7 @@
 
 ## Data health
 
-**Current**. Expected closing session: 2026-11-30. Verified prices: 16/16. Announcements: current (last successful check 2026-12-01). Macro rates: current (curated assumptions 2026-11-26; T-bill results 2026-11-26).
+**Degraded**. Expected closing session: 2026-12-01. Verified prices: 0/16. Announcements: current (last successful check 2026-12-02). Macro rates: current (curated assumptions 2026-11-26; T-bill results 2026-11-26).
 
 Weekdays only; a delayed session can mean a public holiday or source lag.
 
@@ -26,24 +26,21 @@ Strict-rule flags require current critical evidence. A rule-based Buy with incom
 
 ## What changed
 
-Compared with the brief for 2026-11-28.
+Compared with the brief for 2026-12-01.
 
-- Rank: KPLC moved from #3 to #1.
-- Rank: EABL moved from #14 to #11.
-- Rank: SCBK moved from #12 to #15.
-- Unusual move: KPLC -5.4% on 2026-11-30 (threshold 5.0%).
+No rank, tier, threshold, announcement or price changes worth flagging.
 
 ## Strict checks (separate from Buy)
 
 A stock is marked **Strict checks passed** only when all four stricter checks pass: at least 3 valuation models agree on 15% or more upside (Valuation), the quality gate passes with a score of 0.67 or more (Quality), the liquidity, freshness and history screen passes (Screen), and the base return beats the 12.64% hurdle (Return). Risk level is rated separately from seven factors and never changes the valuation or return thresholds. These flags also require current critical live evidence. Agreement of methods is not a probability of profit.
 
-No stock qualifies on 2026-12-01. The closest candidates and the gates they miss:
+No stock qualifies on 2026-12-02. The closest candidates and the gates they miss:
 
 | Ticker | Tier | Gates passed | Missing | Risk |
 |---|---|---|---|---|
-| EQTY | Watch | 3 of 4 | Valuation: 1 of 5 models show at least 15% upside, needs 3 | High |
-| NCBA | Watch | 2 of 4 | Valuation: 0 of 5 models show at least 15% upside, needs 3; Quality: quality gate pass, score 0.55, needs pass and 0.67 | Moderate |
-| KPLC | Avoid | 2 of 4 | Valuation: models disagree: the high fair value is 5.9x the low, limit 3x; Return: unclear while valuation evidence disagrees; Balance sheet: not assessed; Downside: not assessed | High (incomplete) |
+| EQTY | Watch | 3 of 4 | Valuation: 1 of 5 models show at least 15% upside, needs 3; Prices: delayed; Current closing price not verified | High |
+| NCBA | Watch | 2 of 4 | Valuation: 0 of 5 models show at least 15% upside, needs 3; Quality: quality gate pass, score 0.55, needs pass and 0.67; Prices: delayed; Current closing price not verified | Moderate |
+| KPLC | Avoid | 2 of 4 | Valuation: models disagree: the high fair value is 5.9x the low, limit 3x; Return: unclear while valuation evidence disagrees; Prices: delayed; Current closing price not verified; Balance sheet: not assessed; Downside: not assessed | High (incomplete) |
 
 ### Risk profile
 
@@ -66,14 +63,14 @@ Buy candidates first, then Watch. Avoid stocks remain in the full research ranki
 - **Verdict: Watch. Insufficient valuation cushion.**
 - **Why:** The middle case is 12.7% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock. 1 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.
 - **What would change it:** With every estimate held fixed, the valuation cushion rule passes at KES 86.34 or lower. This is a conditional rule threshold, not a price target or a Buy instruction. Peer prices, bond yields and new filings can move the estimates. All other entry and evidence checks still apply.
-- **What to verify:** Read the annual filing and any more recent interim results; verify earnings, dividends and share changes. Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.
+- **What to verify:** Read the annual filing and any more recent interim results; verify earnings, dividends and share changes. Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy. Prices: delayed Current closing price not verified
 - **Already own it?** These entry rules do not decide whether to sell an existing holding.
 
 - NCBA (Watch): 4.1% upside to base fair value KES 92.69; base return 14.8% a year beats the 12.64% hurdle. Insufficient valuation cushion. Moderate risk (beta 0.80; turnover KES 14.8M a day).
 - **Verdict: Watch. Insufficient valuation cushion.**
 - **Why:** The middle case is 14.8% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock. 0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.
 - **What would change it:** With every estimate held fixed, the valuation cushion rule passes at KES 80.59 or lower. This is a conditional rule threshold, not a price target or a Buy instruction. Peer prices, bond yields and new filings can move the estimates. All other entry and evidence checks still apply.
-- **What to verify:** Read the annual filing and any more recent interim results; verify earnings, dividends and share changes. Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.
+- **What to verify:** Read the annual filing and any more recent interim results; verify earnings, dividends and share changes. Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy. Prices: delayed Current closing price not verified
 - **Already own it?** These entry rules do not decide whether to sell an existing holding.
 
 
