@@ -2,53 +2,54 @@
   "candidates": 286,
   "changed": true,
   "current": {
-    "margin_of_safety": 0.5,
-    "momentum": 0.2,
-    "quality": 0.3
+    "dividend_yield": 0.3,
+    "margin_of_safety": 0.1,
+    "momentum": 0.4,
+    "quality": 0.2
   },
-  "data_end": "2026-11-11",
-  "dates": 117,
+  "data_end": "2026-11-30",
+  "dates": 118,
   "first": "2017-03-01",
-  "generated": "2026-11-11",
+  "generated": "2026-12-02",
   "path": [
     {
       "date": "2017-11-01",
       "train": 6,
       "weights": {
-        "dividend_yield": 0.0,
-        "margin_of_safety": 0.5,
-        "momentum": 0.2,
-        "quality": 0.3
+        "dividend_yield": 0.3,
+        "margin_of_safety": 0.1,
+        "momentum": 0.4,
+        "quality": 0.2
       }
     },
     {
       "date": "2017-12-01",
       "train": 7,
       "weights": {
-        "dividend_yield": 0.0,
-        "margin_of_safety": 0.5,
-        "momentum": 0.2,
-        "quality": 0.3
+        "dividend_yield": 0.3,
+        "margin_of_safety": 0.1,
+        "momentum": 0.4,
+        "quality": 0.2
       }
     },
     {
       "date": "2018-01-01",
       "train": 8,
       "weights": {
-        "dividend_yield": 0.0,
-        "margin_of_safety": 0.5,
-        "momentum": 0.2,
-        "quality": 0.3
+        "dividend_yield": 0.3,
+        "margin_of_safety": 0.1,
+        "momentum": 0.4,
+        "quality": 0.2
       }
     },
     {
       "date": "2018-02-01",
       "train": 9,
       "weights": {
-        "dividend_yield": 0.0,
-        "margin_of_safety": 0.3,
-        "momentum": 0.2,
-        "quality": 0.5
+        "dividend_yield": 0.2,
+        "margin_of_safety": 0.1,
+        "momentum": 0.4,
+        "quality": 0.3
       }
     },
     {
@@ -67,8 +68,8 @@
       "weights": {
         "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
-        "momentum": 0.3,
-        "quality": 0.6
+        "momentum": 0.4,
+        "quality": 0.5
       }
     },
     {
@@ -97,8 +98,8 @@
       "weights": {
         "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
-        "quality": 0.4
+        "momentum": 0.4,
+        "quality": 0.5
       }
     },
     {
@@ -107,8 +108,8 @@
       "weights": {
         "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
-        "quality": 0.4
+        "momentum": 0.4,
+        "quality": 0.5
       }
     },
     {
@@ -117,8 +118,8 @@
       "weights": {
         "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
-        "quality": 0.4
+        "momentum": 0.4,
+        "quality": 0.5
       }
     },
     {
@@ -135,20 +136,20 @@
       "date": "2018-11-01",
       "train": 18,
       "weights": {
-        "dividend_yield": 0.5,
-        "margin_of_safety": 0.0,
-        "momentum": 0.3,
-        "quality": 0.2
+        "dividend_yield": 0.4,
+        "margin_of_safety": 0.1,
+        "momentum": 0.0,
+        "quality": 0.5
       }
     },
     {
       "date": "2018-12-01",
       "train": 19,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
-        "momentum": 0.2,
-        "quality": 0.4
+        "dividend_yield": 0.4,
+        "margin_of_safety": 0.0,
+        "momentum": 0.1,
+        "quality": 0.5
       }
     },
     {
@@ -165,9 +166,9 @@
       "date": "2019-02-01",
       "train": 21,
       "weights": {
-        "dividend_yield": 0.5,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.3,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -185,9 +186,9 @@
       "date": "2019-04-01",
       "train": 23,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -195,9 +196,9 @@
       "date": "2019-05-01",
       "train": 24,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -205,9 +206,9 @@
       "date": "2019-06-01",
       "train": 25,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -215,9 +216,9 @@
       "date": "2019-07-01",
       "train": 26,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -225,9 +226,9 @@
       "date": "2019-08-01",
       "train": 27,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -235,9 +236,9 @@
       "date": "2019-09-01",
       "train": 28,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -245,9 +246,9 @@
       "date": "2019-10-01",
       "train": 29,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -255,9 +256,9 @@
       "date": "2019-11-01",
       "train": 30,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -265,9 +266,9 @@
       "date": "2019-12-01",
       "train": 31,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -275,9 +276,9 @@
       "date": "2020-01-01",
       "train": 32,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -285,9 +286,9 @@
       "date": "2020-02-01",
       "train": 33,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -295,9 +296,9 @@
       "date": "2020-03-01",
       "train": 34,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -305,9 +306,9 @@
       "date": "2020-04-01",
       "train": 35,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -315,9 +316,9 @@
       "date": "2020-05-01",
       "train": 36,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -325,9 +326,9 @@
       "date": "2020-06-01",
       "train": 37,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -335,9 +336,9 @@
       "date": "2020-07-01",
       "train": 38,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -345,9 +346,9 @@
       "date": "2020-08-01",
       "train": 39,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -355,9 +356,9 @@
       "date": "2020-09-01",
       "train": 40,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -455,9 +456,9 @@
       "date": "2021-07-01",
       "train": 50,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -465,9 +466,9 @@
       "date": "2021-08-01",
       "train": 51,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -475,9 +476,9 @@
       "date": "2021-09-01",
       "train": 52,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "momentum": 0.4,
         "quality": 0.2
       }
     },
@@ -485,208 +486,208 @@
       "date": "2021-10-01",
       "train": 53,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.2
+        "quality": 0.4
       }
     },
     {
       "date": "2021-11-01",
       "train": 54,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2021-12-01",
       "train": 55,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2022-01-01",
       "train": 56,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2022-02-01",
       "train": 57,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2022-03-01",
       "train": 58,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2022-04-01",
       "train": 59,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2022-05-01",
       "train": 60,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
-        "quality": 0.3
+        "momentum": 0.0,
+        "quality": 0.6
       }
     },
     {
       "date": "2022-06-01",
       "train": 61,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.4,
         "margin_of_safety": 0.0,
-        "momentum": 0.5,
-        "quality": 0.3
+        "momentum": 0.0,
+        "quality": 0.6
       }
     },
     {
       "date": "2022-07-01",
       "train": 62,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2022-08-01",
       "train": 63,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2022-09-01",
       "train": 64,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2022-10-01",
       "train": 65,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.0,
-        "momentum": 0.5,
-        "quality": 0.3
+        "dividend_yield": 0.4,
+        "margin_of_safety": 0.1,
+        "momentum": 0.0,
+        "quality": 0.5
       }
     },
     {
       "date": "2022-11-01",
       "train": 66,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2022-12-01",
       "train": 67,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2023-01-01",
       "train": 68,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2023-02-01",
       "train": 69,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2023-03-01",
       "train": 70,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2023-04-01",
       "train": 71,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2023-05-01",
       "train": 72,
       "weights": {
-        "dividend_yield": 0.2,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.0,
         "momentum": 0.5,
-        "quality": 0.3
+        "quality": 0.4
       }
     },
     {
       "date": "2023-06-01",
       "train": 73,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.0,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.1,
         "momentum": 0.5,
         "quality": 0.3
       }
@@ -695,8 +696,8 @@
       "date": "2023-07-01",
       "train": 74,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.0,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.1,
         "momentum": 0.5,
         "quality": 0.3
       }
@@ -705,8 +706,8 @@
       "date": "2023-08-01",
       "train": 75,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.0,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.1,
         "momentum": 0.5,
         "quality": 0.3
       }
@@ -715,8 +716,8 @@
       "date": "2023-09-01",
       "train": 76,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.0,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.1,
         "momentum": 0.5,
         "quality": 0.3
       }
@@ -725,8 +726,8 @@
       "date": "2023-10-01",
       "train": 77,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.0,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.1,
         "momentum": 0.5,
         "quality": 0.3
       }
@@ -735,8 +736,8 @@
       "date": "2023-11-01",
       "train": 78,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.0,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.1,
         "momentum": 0.5,
         "quality": 0.3
       }
@@ -745,8 +746,8 @@
       "date": "2023-12-01",
       "train": 79,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.0,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.1,
         "momentum": 0.5,
         "quality": 0.3
       }
@@ -755,8 +756,8 @@
       "date": "2024-01-01",
       "train": 80,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.0,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.1,
         "momentum": 0.5,
         "quality": 0.3
       }
@@ -765,28 +766,28 @@
       "date": "2024-02-01",
       "train": 81,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.1,
-        "momentum": 0.4,
-        "quality": 0.2
+        "momentum": 0.5,
+        "quality": 0.3
       }
     },
     {
       "date": "2024-03-01",
       "train": 82,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.1,
         "margin_of_safety": 0.1,
-        "momentum": 0.4,
-        "quality": 0.2
+        "momentum": 0.5,
+        "quality": 0.3
       }
     },
     {
       "date": "2024-04-01",
       "train": 83,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
         "quality": 0.3
       }
@@ -795,28 +796,28 @@
       "date": "2024-05-01",
       "train": 84,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2024-06-01",
       "train": 85,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2024-07-01",
       "train": 86,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
         "quality": 0.3
       }
@@ -825,9 +826,9 @@
       "date": "2024-08-01",
       "train": 87,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.0,
-        "momentum": 0.5,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
+        "momentum": 0.4,
         "quality": 0.3
       }
     },
@@ -835,30 +836,30 @@
       "date": "2024-09-01",
       "train": 88,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2024-10-01",
       "train": 89,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2024-11-01",
       "train": 90,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
@@ -876,8 +877,8 @@
       "train": 92,
       "weights": {
         "dividend_yield": 0.1,
-        "margin_of_safety": 0.1,
-        "momentum": 0.5,
+        "margin_of_safety": 0.2,
+        "momentum": 0.4,
         "quality": 0.3
       }
     },
@@ -885,8 +886,8 @@
       "date": "2025-02-01",
       "train": 93,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
         "quality": 0.3
       }
@@ -895,8 +896,8 @@
       "date": "2025-03-01",
       "train": 94,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
         "quality": 0.3
       }
@@ -905,78 +906,78 @@
       "date": "2025-04-01",
       "train": 95,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2025-05-01",
       "train": 96,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2025-06-01",
       "train": 97,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
-        "momentum": 0.4,
-        "quality": 0.2
+        "dividend_yield": 0.2,
+        "margin_of_safety": 0.0,
+        "momentum": 0.5,
+        "quality": 0.3
       }
     },
     {
       "date": "2025-07-01",
       "train": 98,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.2,
         "margin_of_safety": 0.1,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2025-08-01",
       "train": 99,
       "weights": {
-        "dividend_yield": 0.3,
+        "dividend_yield": 0.2,
         "margin_of_safety": 0.1,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2025-09-01",
       "train": 100,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2025-10-01",
       "train": 101,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2025-11-01",
       "train": 102,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
         "quality": 0.3
       }
@@ -985,8 +986,8 @@
       "date": "2025-12-01",
       "train": 103,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
         "quality": 0.3
       }
@@ -995,8 +996,8 @@
       "date": "2026-01-01",
       "train": 104,
       "weights": {
-        "dividend_yield": 0.2,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
         "quality": 0.3
       }
@@ -1005,40 +1006,40 @@
       "date": "2026-02-01",
       "train": 105,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2026-03-01",
       "train": 106,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2026-04-01",
       "train": 107,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2026-05-01",
       "train": 108,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
@@ -1046,9 +1047,9 @@
       "train": 109,
       "weights": {
         "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
-        "momentum": 0.4,
-        "quality": 0.2
+        "margin_of_safety": 0.2,
+        "momentum": 0.2,
+        "quality": 0.3
       }
     },
     {
@@ -1056,94 +1057,106 @@
       "train": 110,
       "weights": {
         "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
-        "momentum": 0.4,
-        "quality": 0.2
+        "margin_of_safety": 0.2,
+        "momentum": 0.2,
+        "quality": 0.3
       }
     },
     {
       "date": "2026-08-01",
       "train": 111,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2026-09-01",
       "train": 112,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2026-10-01",
       "train": 113,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
       }
     },
     {
       "date": "2026-11-01",
       "train": 114,
       "weights": {
-        "dividend_yield": 0.3,
-        "margin_of_safety": 0.1,
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
         "momentum": 0.4,
-        "quality": 0.2
+        "quality": 0.3
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "train": 115,
+      "weights": {
+        "dividend_yield": 0.1,
+        "margin_of_safety": 0.2,
+        "momentum": 0.4,
+        "quality": 0.3
       }
     }
   ],
   "proposal": {
-    "dividend_yield": 0.3,
-    "margin_of_safety": 0.1,
+    "dividend_yield": 0.1,
+    "margin_of_safety": 0.2,
     "momentum": 0.4,
-    "quality": 0.2
+    "quality": 0.3
   },
-  "recommend": true,
+  "recommend": false,
   "results": {
     "12": {
       "current": {
-        "excess": 0.031341222711113885,
-        "hit_rate": 0.5381443298969072,
-        "ic": 0.09404483731348498,
+        "excess": 0.042749051385807944,
+        "hit_rate": 0.5917525773195876,
+        "ic": 0.2577639259870915,
         "n": 97,
-        "top_return": 0.23382720842575594,
-        "universe": 0.20248598571464205
+        "top_return": 0.24486701539417272,
+        "universe": 0.20211796400836474
       },
+      "ic_win_share": 0.5051546391752577,
       "tuned": {
-        "excess": 0.05588546243975874,
-        "hit_rate": 0.5958762886597938,
-        "ic": 0.23220039511731444,
+        "excess": 0.04251134271434335,
+        "hit_rate": 0.5938144329896907,
+        "ic": 0.2548321700535163,
         "n": 97,
-        "top_return": 0.2583714481544008,
-        "universe": 0.20248598571464205
+        "top_return": 0.2446293067227081,
+        "universe": 0.20211796400836474
       }
     },
     "3": {
       "current": {
-        "excess": 0.014343567029065104,
-        "hit_rate": 0.5018867924528302,
-        "ic": 0.07477293331899325,
-        "n": 106,
-        "top_return": 0.05922728349835283,
-        "universe": 0.04488371646928772
-      },
-      "tuned": {
-        "excess": 0.019471018824180352,
+        "excess": 0.019525611011336253,
         "hit_rate": 0.5264150943396226,
-        "ic": 0.14740391868582767,
+        "ic": 0.18632689914598904,
         "n": 106,
-        "top_return": 0.06435473529346808,
-        "universe": 0.04488371646928772
+        "top_return": 0.06436099770592887,
+        "universe": 0.044835386694592604
+      },
+      "ic_win_share": 0.4339622641509434,
+      "tuned": {
+        "excess": 0.01852081992004957,
+        "hit_rate": 0.5169811320754717,
+        "ic": 0.15933885759079985,
+        "n": 106,
+        "top_return": 0.06335620661464218,
+        "universe": 0.044835386694592604
       }
     }
   }
