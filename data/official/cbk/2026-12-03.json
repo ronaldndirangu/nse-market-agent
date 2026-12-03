@@ -1,0 +1,21 @@
+{
+  "issue_date": "2026-12-07",
+  "observed_on": "2026-12-03",
+  "rates": {
+    "182": {
+      "issue": 2685,
+      "value": 0.08808999999999999
+    },
+    "364": {
+      "issue": 2641,
+      "value": 0.089841
+    },
+    "91": {
+      "issue": 2711,
+      "value": 0.087493
+    }
+  },
+  "released": "2026-12-03",
+  "sha256": "211c2048ebae2d7bfdb9c14992e817eb27ec73f98b2d86ed232dcbfce406f6c0",
+  "source": "https://www.centralbank.go.ke/uploads/91_day_historical_treasury_bill_results/949987500_RESULTS%202711-091%202685-182%202641-364%20DATED%2007-12-2026.pdf"
+}
