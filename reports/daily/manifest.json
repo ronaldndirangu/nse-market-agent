@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-05",
-  "generated": "2026-12-04T21:27:55+00:00",
+  "generated": "2026-12-04T22:02:25+00:00",
   "ledger": {
     "code_sha": "9191da6e827e",
     "date": "2026-12-05",
@@ -9,6 +9,6 @@
     "rows": 16,
     "sha256": "50d988d19406c8280d85100825ebcc5298d35bc95f728f5d0f23de7801c32569"
   },
-  "revision": "3f36986615e12775565d",
-  "snapshot": "snapshots/3f36986615e12775565d.json"
+  "revision": "5c933f3a1053b4b0fe1b",
+  "snapshot": "snapshots/5c933f3a1053b4b0fe1b.json"
 }
