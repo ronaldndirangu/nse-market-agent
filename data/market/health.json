@@ -1,8 +1,8 @@
 {
   "announcements": {
     "error": null,
-    "last_attempt": "2026-12-03T18:57:53+03:00",
-    "last_success": "2026-12-03T18:57:53+03:00",
+    "last_attempt": "2026-12-05T00:27:54+03:00",
+    "last_success": "2026-12-05T00:27:54+03:00",
     "successful": true
   },
   "cbk_history": {
@@ -12,13 +12,14 @@
   },
   "official": {
     "cbk": {
-      "last_attempt": "2026-12-03T18:49:12+03:00",
+      "error": "CBK results links are missing",
+      "last_attempt": "2026-12-05T00:27:48+03:00",
       "last_success": "2026-12-03T18:49:12+03:00",
-      "successful": true
+      "successful": false
     },
     "knbs": {
       "error": "HTTPSConnectionPool(host='www.knbs.or.ke', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))",
-      "last_attempt": "2026-12-03T18:49:23+03:00",
+      "last_attempt": "2026-12-05T00:27:51+03:00",
       "last_success": "2026-11-12T23:59:55+03:00",
       "successful": false
     }
@@ -26,8 +27,8 @@
   "prices": {
     "consecutive_failures": 0,
     "errors": [],
-    "last_attempt": "2026-12-03T18:49:12+03:00",
-    "last_success": "2026-12-03T18:49:12+03:00",
+    "last_attempt": "2026-12-05T00:27:47+03:00",
+    "last_success": "2026-12-05T00:27:47+03:00",
     "source": "nse",
     "successful": true
   }
