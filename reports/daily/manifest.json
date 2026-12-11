@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-10",
-  "generated": "2026-12-10T04:04:36+00:00",
+  "as_of": "2026-12-11",
+  "generated": "2026-12-11T06:37:12+00:00",
   "ledger": {
-    "code_sha": "5fa256464c1f",
-    "date": "2026-12-10",
+    "code_sha": null,
+    "date": "2026-12-11",
     "differences": [],
     "path": "data/rankings/live/2026-12.csv",
-    "rows": 16,
-    "sha256": "5b3f79528746c53eaa63d526973ac6d96a6d89d2ec521a9fe44441f82f6efc57"
+    "rows": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
   },
-  "revision": "a823033a441277286c51",
-  "snapshot": "snapshots/a823033a441277286c51.json"
+  "revision": "d525de32438aac9c99f7",
+  "snapshot": "snapshots/d525de32438aac9c99f7.json"
 }

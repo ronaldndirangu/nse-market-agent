@@ -1,61 +1,65 @@
 {
   "alerts": [],
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "changes": {
     "announcements": 0,
     "crossings": 0,
     "moves": 0,
-    "prev_date": "2026-12-09",
+    "prev_date": "2026-12-10",
     "tiers": 0,
     "top_in": [],
     "top_out": [],
     "verdict_details": []
   },
-  "code_sha": "5fa256464c1f",
+  "code_sha": "ca3713d794ea",
   "counts": {
     "Avoid": 14,
     "Buy": 0,
     "Watch": 2
   },
-  "generated": "2026-12-10T04:04:36+00:00",
+  "generated": "2026-12-11T06:37:12+00:00",
   "health": {
     "announcements": {
       "fetch": {
         "error": null,
-        "last_attempt": "2026-12-10T07:04:35+03:00",
-        "last_success": "2026-12-10T07:04:35+03:00",
+        "last_attempt": "2026-12-11T09:37:12+03:00",
+        "last_success": "2026-12-11T09:37:12+03:00",
         "successful": true
       },
-      "last_success": "2026-12-10",
+      "last_success": "2026-12-11",
       "status": "Current"
     },
-    "checked_at": "2026-12-10T07:04:35+03:00",
+    "checked_at": "2026-12-11T09:37:12+03:00",
     "critical_ok": false,
-    "expected_session": "2026-12-09",
+    "expected_session": "2026-12-10",
     "issues": [
-      "Macro rates: delayed"
+      "Prices: delayed",
+      "Macro rates: stale"
     ],
-    "ledger_ready": true,
+    "ledger_ready": false,
     "macro": {
       "as_of": "2026-11-26",
-      "curated_status": "Current",
-      "status": "Delayed",
+      "curated_status": "Stale",
+      "status": "Stale",
       "tbill_as_of": "2026-12-03",
       "tbill_status": "Current"
     },
-    "next_update_due": "2026-12-10T17:00:00+03:00",
+    "next_update_due": "2026-12-11T17:00:00+03:00",
     "prices": {
-      "current": 16,
+      "current": 0,
       "fetch": {
-        "consecutive_failures": 0,
-        "errors": [],
-        "last_attempt": "2026-12-10T07:04:29+03:00",
+        "consecutive_failures": 1,
+        "errors": [
+          "nse: intraday snapshot for 2026-12-11",
+          "afx: HTTPSConnectionPool(host='afx.kwayisi.org', port=443): Max retries exceeded with url: /nse/ (Caused by NewConnectionError(\"HTTPSConnection(host='afx.kwayisi.org', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        ],
+        "last_attempt": "2026-12-11T09:37:07+03:00",
         "last_success": "2026-12-10T07:04:29+03:00",
         "source": "nse",
-        "successful": true
+        "successful": false
       },
       "source": "nse",
-      "status": "Current",
+      "status": "Delayed",
       "total": 16
     },
     "session_note": "Weekdays only; a delayed session can mean a public holiday or source lag.",
@@ -66,150 +70,150 @@
         "pending_results": [],
         "period": "FY2025",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "BAT": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "CARB": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2026",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "COOP": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "DTK": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "EABL": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2026",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "EQTY": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "IMH": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "KCB": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "KEGN": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2026",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "KPLC": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2026",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "NCBA": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "SBIC": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "SCBK": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "SCOM": {
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2026",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       },
       "TOTL": {
         "fundamentals_status": "Current",
@@ -226,34 +230,34 @@
         ],
         "period": "FY2025",
         "price_date": "2026-12-09",
-        "status": "Current",
+        "status": "Delayed",
         "suspended": false,
         "suspension_known": true,
-        "verified": true
+        "verified": false
       }
     }
   },
   "high_confidence": [],
   "hurdle": 0.12636485,
   "ledger": {
-    "code_sha": "5fa256464c1f",
-    "date": "2026-12-10",
+    "code_sha": null,
+    "date": "2026-12-11",
     "differences": [],
     "path": "data/rankings/live/2026-12.csv",
-    "rows": 16,
-    "sha256": "5b3f79528746c53eaa63d526973ac6d96a6d89d2ec521a9fe44441f82f6efc57"
+    "rows": 0,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
   },
   "macro": {
     "_source_status": {
       "cbk": {
         "error": "CBK results links are missing",
-        "last_attempt": "2026-12-10T07:04:29+03:00",
+        "last_attempt": "2026-12-11T09:37:08+03:00",
         "last_success": "2026-12-03T18:49:12+03:00",
         "successful": false
       },
       "knbs": {
         "error": "HTTPSConnectionPool(host='www.knbs.or.ke', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))",
-        "last_attempt": "2026-12-10T07:04:31+03:00",
+        "last_attempt": "2026-12-11T09:37:09+03:00",
         "last_success": "2026-11-12T23:59:55+03:00",
         "successful": false
       }
@@ -373,7 +377,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -438,7 +444,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "The middle case is 13.0% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock.",
@@ -602,7 +610,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -667,7 +677,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "The middle case is 14.9% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock.",
@@ -830,7 +842,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -881,7 +895,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "0 of 2 methods estimate at least 15% upside; 2 must agree. This cushion allows for errors in the estimates.",
@@ -1044,7 +1060,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -1095,7 +1113,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "0 of 2 methods estimate at least 15% upside; 2 must agree. This cushion allows for errors in the estimates.",
@@ -1249,7 +1269,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -1314,7 +1336,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "The middle case is 13.0% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock.",
@@ -1475,7 +1499,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed",
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified",
           "Downside: not assessed"
         ]
       },
@@ -1541,7 +1567,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed",
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified",
           "Downside: not assessed"
         ],
         "why": [
@@ -1700,7 +1728,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -1766,7 +1796,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
@@ -1928,7 +1960,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed",
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified",
           "Balance sheet: not assessed",
           "Downside: not assessed"
         ]
@@ -1980,7 +2014,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed",
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified",
           "Balance sheet: not assessed",
           "Downside: not assessed"
         ],
@@ -2139,7 +2175,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -2190,7 +2228,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "0 of 2 methods estimate at least 15% upside; 2 must agree. This cushion allows for errors in the estimates.",
@@ -2345,7 +2385,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -2411,7 +2453,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
@@ -2573,7 +2617,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -2639,7 +2685,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
@@ -2794,7 +2842,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed",
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified",
           "Downside: not assessed"
         ]
       },
@@ -2860,7 +2910,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed",
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified",
           "Downside: not assessed"
         ],
         "why": [
@@ -3029,7 +3081,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -3080,7 +3134,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "0 of 2 methods estimate at least 15% upside; 2 must agree. This cushion allows for errors in the estimates.",
@@ -3248,7 +3304,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -3299,7 +3357,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "0 of 2 methods estimate at least 15% upside; 2 must agree. This cushion allows for errors in the estimates.",
@@ -3453,7 +3513,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed",
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified",
           "Results notice awaits human review; newer figures or publication dates need verification",
           "Balance sheet: not assessed"
         ]
@@ -3507,7 +3569,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed",
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified",
           "Results notice awaits human review; newer figures or publication dates need verification",
           "Balance sheet: not assessed"
         ],
@@ -3676,7 +3740,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -3742,7 +3808,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
@@ -3900,7 +3968,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -3951,7 +4021,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "0 of 2 methods estimate at least 15% upside; 2 must agree. This cushion allows for errors in the estimates.",
@@ -4104,7 +4176,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -4171,7 +4245,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "Piotroski 2/5 below gate",
@@ -4336,7 +4412,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -4401,7 +4479,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "The middle case is 14.9% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock.",
@@ -4516,7 +4596,7 @@
       "why": "NCBA (Watch): 4.2% upside to base fair value KES 92.76; base return 14.9% a year beats the 12.64% hurdle. Insufficient valuation cushion. Moderate risk (turnover KES 15.3M a day; bear case -0.4% a year)."
     }
   ],
-  "revision": "a823033a441277286c51",
+  "revision": "d525de32438aac9c99f7",
   "rule": "A stock is marked **Strict checks passed** only when all four stricter checks pass: at least 3 valuation models agree on 15% or more upside (Valuation), the quality gate passes with a score of 0.67 or more (Quality), the liquidity, freshness and history screen passes (Screen), and the base return beats the 12.64% hurdle (Return). Risk level is rated separately from seven factors and never changes the valuation or return thresholds. These flags also require current critical live evidence. Agreement of methods is not a probability of profit.",
   "tbill_net": 0.07636485,
   "top": [
@@ -4563,7 +4643,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -4628,7 +4710,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "The middle case is 13.0% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock.",
@@ -4792,7 +4876,9 @@
           }
         ],
         "held_back": [
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ]
       },
       "decision": {
@@ -4857,7 +4943,9 @@
         "verify": [
           "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
           "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: delayed"
+          "Prices: delayed",
+          "Macro rates: stale",
+          "Current closing price not verified"
         ],
         "why": [
           "The middle case is 14.9% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock.",
