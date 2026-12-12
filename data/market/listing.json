@@ -1,16 +1,13 @@
 {
-  "errors": [
-    "nse: intraday snapshot for 2026-12-11",
-    "afx: HTTPSConnectionPool(host='afx.kwayisi.org', port=443): Max retries exceeded with url: /nse/ (Caused by NewConnectionError(\"HTTPSConnection(host='afx.kwayisi.org', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-  ],
-  "intraday": true,
-  "market_status": "open",
+  "errors": [],
+  "intraday": false,
+  "market_status": "closed",
   "rows": {
     "ABSA": {
-      "price": 30,
+      "price": 31.1,
       "suspended": null,
-      "turnover": 7892201.3,
-      "volume": 262967
+      "turnover": 4658830.3,
+      "volume": 149774
     },
     "ALP": {
       "price": 1.02,
@@ -21,8 +18,8 @@
     "AMAC": {
       "price": 297.5,
       "suspended": null,
-      "turnover": 12944,
-      "volume": 44
+      "turnover": 10106,
+      "volume": 35
     },
     "ARM": {
       "price": null,
@@ -37,28 +34,28 @@
       "volume": null
     },
     "BAT": {
-      "price": 494,
+      "price": 491.75,
       "suspended": null,
-      "turnover": 7583283,
-      "volume": 15349
+      "turnover": 6109074.75,
+      "volume": 12420
     },
     "BKG": {
-      "price": 58.5,
+      "price": 61.75,
       "suspended": null,
-      "turnover": 416413,
-      "volume": 7104
+      "turnover": 6038041.25,
+      "volume": 97938
     },
     "BOC": {
-      "price": 175,
+      "price": 174.75,
       "suspended": null,
-      "turnover": 238333,
-      "volume": 1362
+      "turnover": 170706,
+      "volume": 977
     },
     "BRIT": {
-      "price": 17.75,
+      "price": 17.9,
       "suspended": null,
-      "turnover": 822745.9,
-      "volume": 46320
+      "turnover": 238022.4,
+      "volume": 13298
     },
     "CABL": {
       "price": 1.71,
@@ -69,38 +66,38 @@
     "CARB": {
       "price": 33.85,
       "suspended": null,
-      "turnover": 11513341.1,
-      "volume": 340066
+      "turnover": 878548.9,
+      "volume": 25971
     },
     "CGEN": {
-      "price": 258,
+      "price": 255.25,
       "suspended": null,
-      "turnover": 174181.5,
-      "volume": 675
+      "turnover": 841252.75,
+      "volume": 3295
     },
     "CIC": {
-      "price": 4.38,
+      "price": 4.42,
       "suspended": null,
-      "turnover": 214485.5,
-      "volume": 49018
+      "turnover": 169863.1,
+      "volume": 38411
     },
     "COOP": {
-      "price": 36.5,
+      "price": 36.55,
       "suspended": null,
-      "turnover": 18498538.3,
-      "volume": 506608
+      "turnover": 16800600.15,
+      "volume": 459825
     },
     "CRWN": {
-      "price": 59.75,
+      "price": 60.75,
       "suspended": null,
-      "turnover": 121354.75,
-      "volume": 2032
+      "turnover": 25998.5,
+      "volume": 428
     },
     "CTUM": {
-      "price": 17.25,
+      "price": 17.2,
       "suspended": null,
-      "turnover": 186874.45,
-      "volume": 10846
+      "turnover": 103785.85,
+      "volume": 6037
     },
     "DCON": {
       "price": null,
@@ -109,40 +106,40 @@
       "volume": null
     },
     "DNTE": {
-      "price": 56.5,
+      "price": 56.25,
       "suspended": null,
-      "turnover": 2179046.75,
-      "volume": 38528
+      "turnover": 1823820.5,
+      "volume": 32401
     },
     "DTK": {
-      "price": 180.25,
+      "price": 180,
       "suspended": null,
-      "turnover": 7935099,
-      "volume": 44007
+      "turnover": 4783456.75,
+      "volume": 26564
     },
     "EABL": {
-      "price": 277.5,
+      "price": 277.25,
       "suspended": null,
-      "turnover": 51827687.5,
-      "volume": 186699
+      "turnover": 8776484,
+      "volume": 31665
     },
     "EGAD": {
-      "price": 28.45,
+      "price": 28.25,
       "suspended": null,
-      "turnover": 48086.55,
-      "volume": 1689
+      "turnover": 18307.7,
+      "volume": 648
     },
     "EQTY": {
       "price": 95.5,
       "suspended": null,
-      "turnover": 257875932,
-      "volume": 2700200
+      "turnover": 336032907.25,
+      "volume": 3518692
     },
     "EVRD": {
-      "price": 0.93,
+      "price": 0.9,
       "suspended": null,
-      "turnover": 56599.08,
-      "volume": 61130
+      "turnover": 994574.99,
+      "volume": 1103158
     },
     "FAHR": {
       "price": 5.52,
@@ -153,26 +150,26 @@
     "FMLY": {
       "price": 27.55,
       "suspended": null,
-      "turnover": 723563.55,
-      "volume": 26284
+      "turnover": 5615239.3,
+      "volume": 203917
     },
     "FTGH": {
-      "price": 2.08,
+      "price": 2.11,
       "suspended": null,
-      "turnover": 180520.77,
-      "volume": 86975
+      "turnover": 15931.53,
+      "volume": 7545
     },
     "GLD": {
       "price": 4410,
       "suspended": null,
-      "turnover": 219480,
-      "volume": 49
+      "turnover": 239755,
+      "volume": 53
     },
     "HAFR": {
-      "price": 1.01,
+      "price": 0.99,
       "suspended": null,
-      "turnover": 35194.07,
-      "volume": 34832
+      "turnover": 232791.86,
+      "volume": 234392
     },
     "HBE": {
       "price": 4.66,
@@ -181,10 +178,10 @@
       "volume": 0
     },
     "HFCB": {
-      "price": 12.35,
+      "price": 12.45,
       "suspended": null,
-      "turnover": 793763.45,
-      "volume": 64336
+      "turnover": 1001392.5,
+      "volume": 80587
     },
     "HFCK": {
       "price": 0.1,
@@ -195,62 +192,62 @@
     "IMH": {
       "price": 78,
       "suspended": null,
-      "turnover": 61415726.25,
-      "volume": 787510
+      "turnover": 15403764,
+      "volume": 197427
     },
     "JUB": {
-      "price": 391.5,
+      "price": 395.25,
       "suspended": null,
-      "turnover": 553140.5,
-      "volume": 1413
+      "turnover": 109864.75,
+      "volume": 278
     },
     "KAPC": {
-      "price": 325.25,
+      "price": 329,
       "suspended": null,
-      "turnover": 764766,
-      "volume": 2351
+      "turnover": 47054,
+      "volume": 143
     },
     "KCB": {
       "price": 88,
       "suspended": null,
-      "turnover": 127591445.75,
-      "volume": 1449852
+      "turnover": 43250863.75,
+      "volume": 491528
     },
     "KEGN": {
-      "price": 9.52,
+      "price": 9.54,
       "suspended": null,
-      "turnover": 5062339.58,
-      "volume": 531288
+      "turnover": 5685422.08,
+      "volume": 595689
     },
     "KNRE": {
       "price": 3.98,
       "suspended": null,
-      "turnover": 5044764.1,
-      "volume": 1266557
+      "turnover": 1644081.61,
+      "volume": 413115
     },
     "KPC": {
-      "price": 10.2,
+      "price": 10.35,
       "suspended": null,
-      "turnover": 1099863.94,
-      "volume": 107919
+      "turnover": 1784559.65,
+      "volume": 172203
     },
     "KPLC": {
-      "price": 20.6,
+      "price": 20.85,
       "suspended": null,
-      "turnover": 10629291.4,
-      "volume": 515801
+      "turnover": 3814144.45,
+      "volume": 183034
     },
     "KQ": {
-      "price": 4.93,
+      "price": 4.9,
       "suspended": null,
-      "turnover": 607223.33,
-      "volume": 123211
+      "turnover": 643669.46,
+      "volume": 131423
     },
     "KUKZ": {
       "price": 408,
       "suspended": null,
-      "turnover": 23640.5,
-      "volume": 55
+      "turnover": 27841,
+      "volume": 65
     },
     "KURV": {
       "price": 1230,
@@ -265,22 +262,22 @@
       "volume": 0
     },
     "LBTY": {
-      "price": 9.08,
+      "price": 9.52,
       "suspended": null,
-      "turnover": 178132.02,
-      "volume": 19615
+      "turnover": 107565.26,
+      "volume": 11293
     },
     "LIMT": {
-      "price": 551,
+      "price": 560,
       "suspended": null,
-      "turnover": 14490,
-      "volume": 26
+      "turnover": 302700,
+      "volume": 541
     },
     "LKL": {
-      "price": 2.49,
+      "price": 2.52,
       "suspended": null,
-      "turnover": 23167.53,
-      "volume": 9312
+      "turnover": 8856.66,
+      "volume": 3508
     },
     "MSC": {
       "price": 0.29,
@@ -295,106 +292,106 @@
       "volume": null
     },
     "NBV": {
-      "price": 1.22,
+      "price": 1.24,
       "suspended": null,
-      "turnover": 360588.3,
-      "volume": 295039
+      "turnover": 87515.27,
+      "volume": 70494
     },
     "NCBA": {
-      "price": 88,
+      "price": 88.75,
       "suspended": null,
-      "turnover": 82903052.5,
-      "volume": 941786
+      "turnover": 4497047.5,
+      "volume": 50618
     },
     "NMG": {
-      "price": 13.1,
+      "price": 13.45,
       "suspended": null,
-      "turnover": 175038.65,
-      "volume": 13341
+      "turnover": 1173524.8,
+      "volume": 87101
     },
     "NSE": {
-      "price": 33.7,
+      "price": 34.3,
       "suspended": null,
-      "turnover": 954963.5,
-      "volume": 28336
+      "turnover": 898329.2,
+      "volume": 26175
     },
     "OCH": {
-      "price": 9.18,
+      "price": 8.98,
       "suspended": null,
-      "turnover": 153823.86,
-      "volume": 16773
+      "turnover": 74746.32,
+      "volume": 8321
     },
     "PORT": {
-      "price": 105,
+      "price": 101,
       "suspended": null,
-      "turnover": 53428522.25,
-      "volume": 508895
+      "turnover": 113730,
+      "volume": 1126
     },
     "QMRT": {
-      "price": 7.58,
+      "price": 7.62,
       "suspended": null,
-      "turnover": 3293176.16,
-      "volume": 434255
+      "turnover": 1011949.76,
+      "volume": 132858
     },
     "SASN": {
-      "price": 22.45,
+      "price": 22.5,
       "suspended": null,
-      "turnover": 116677.7,
-      "volume": 5201
+      "turnover": 6568.7,
+      "volume": 292
     },
     "SBIC": {
       "price": 270.25,
       "suspended": null,
-      "turnover": 77635489.5,
-      "volume": 287397
+      "turnover": 21096145.5,
+      "volume": 78064
     },
     "SCAN": {
-      "price": 1.8399999999999999,
+      "price": 1.8599999999999999,
       "suspended": null,
-      "turnover": 92271.51,
-      "volume": 50177
+      "turnover": 32233.12,
+      "volume": 17317
     },
     "SCBK": {
-      "price": 322.5,
+      "price": 329,
       "suspended": null,
-      "turnover": 88719019.5,
-      "volume": 275034
+      "turnover": 13612204,
+      "volume": 41388
     },
     "SCOM": {
-      "price": 33.75,
+      "price": 33.65,
       "suspended": null,
-      "turnover": 462681814.8,
-      "volume": 13709709
+      "turnover": 301132247.6,
+      "volume": 8945792
     },
     "SGL": {
-      "price": 5.72,
+      "price": 5.68,
       "suspended": null,
-      "turnover": 30919.94,
-      "volume": 5404
+      "turnover": 1866.14,
+      "volume": 328
     },
     "SKL": {
-      "price": 13.6,
+      "price": 13.65,
       "suspended": null,
-      "turnover": 27245.75,
-      "volume": 2006
+      "turnover": 13124.85,
+      "volume": 960
     },
     "SLAM": {
-      "price": 9.58,
+      "price": 9.38,
       "suspended": null,
-      "turnover": 63560.22,
-      "volume": 6634
+      "turnover": 154911.02,
+      "volume": 16509
     },
     "SMER": {
-      "price": 15.35,
+      "price": 14.9,
       "suspended": null,
-      "turnover": 24672.9,
-      "volume": 1606
+      "turnover": 22646.55,
+      "volume": 1519
     },
     "SMWF": {
-      "price": 932,
+      "price": 884,
       "suspended": null,
-      "turnover": 278672,
-      "volume": 299
+      "turnover": 1427113,
+      "volume": 1615
     },
     "TCL": {
       "price": 1.12,
@@ -403,16 +400,16 @@
       "volume": null
     },
     "TOTL": {
-      "price": 44.4,
+      "price": 44.05,
       "suspended": null,
-      "turnover": 116854.9,
-      "volume": 2631
+      "turnover": 261260.7,
+      "volume": 5928
     },
     "TPSE": {
       "price": 17.7,
       "suspended": null,
-      "turnover": 42287.3,
-      "volume": 2388
+      "turnover": 58884.7,
+      "volume": 3326
     },
     "TRFC": {
       "price": 1.28,
@@ -421,40 +418,40 @@
       "volume": 100000
     },
     "UCHM": {
-      "price": 1.22,
+      "price": 1.24,
       "suspended": null,
-      "turnover": 130292.36,
-      "volume": 106763
+      "turnover": 98352.03,
+      "volume": 79139
     },
     "UMME": {
-      "price": 6.04,
+      "price": 6.12,
       "suspended": null,
-      "turnover": 179239.66,
-      "volume": 29648
+      "turnover": 70815.96,
+      "volume": 11567
     },
     "UNGA": {
-      "price": 33.75,
+      "price": 34.4,
       "suspended": null,
-      "turnover": 164237.25,
-      "volume": 4866
+      "turnover": 12700,
+      "volume": 369
     },
     "WSAB": {
-      "price": 12.95,
+      "price": 13,
       "suspended": null,
-      "turnover": 49274000.8,
-      "volume": 3800601
+      "turnover": 21775535,
+      "volume": 1675439
     },
     "WTK": {
-      "price": 154.75,
+      "price": 155,
       "suspended": null,
-      "turnover": 1071806,
-      "volume": 6929
+      "turnover": 2815472.75,
+      "volume": 18171
     },
     "XPRS": {
-      "price": 7.84,
+      "price": 7.9399999999999995,
       "suspended": null,
-      "turnover": 57654.52,
-      "volume": 7345
+      "turnover": 120462.42,
+      "volume": 15188
     }
   },
   "source": "nse",
