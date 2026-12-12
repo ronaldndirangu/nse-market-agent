@@ -24356,8 +24356,8 @@
       "winners": 575
     }
   },
-  "data_end": "2026-12-04",
-  "generated": "2026-12-04",
+  "data_end": "2026-12-11",
+  "generated": "2026-12-12",
   "ic": {
     "composite": {
       "1": {
@@ -24500,18 +24500,36 @@
   },
   "live": {
     "1": {
-      "above_bull": null,
-      "below_bear": null,
-      "calibration": null,
-      "calibration_n": 0,
-      "detail": [],
-      "excess": null,
-      "hit_rate": null,
-      "ic": null,
-      "nasi": null,
-      "top_return": null,
-      "universe": null,
-      "windows": 0
+      "above_bull": 0.1875,
+      "below_bear": 0.6875,
+      "calibration": 0.125,
+      "calibration_n": 16,
+      "detail": [
+        {
+          "end": "2026-12-11",
+          "excess": 0.006372934867742534,
+          "hit_rate": 0.6,
+          "ic": -0.28823529411764703,
+          "nasi": 0.0,
+          "start": "2026-11-11",
+          "top": [
+            "KPLC",
+            "KCB",
+            "EQTY",
+            "COOP",
+            "ABSA"
+          ],
+          "top_return": -0.023799024856795768,
+          "universe": -0.030171959724538303
+        }
+      ],
+      "excess": 0.006372934867742534,
+      "hit_rate": 0.6,
+      "ic": -0.28823529411764703,
+      "nasi": 0.0,
+      "top_return": -0.023799024856795768,
+      "universe": -0.030171959724538303,
+      "windows": 1
     },
     "12": {
       "above_bull": null,
@@ -24556,7 +24574,7 @@
       "windows": 0
     }
   },
-  "live_dates": 16,
+  "live_dates": 20,
   "live_first": "2026-11-11",
   "recon_dates": 118,
   "recon_first": "2017-03-01",

@@ -7,7 +7,7 @@
   },
   "cbk_history": {
     "error": "CBK monthly CSV has no 91-day T-bill column",
-    "last_attempt": "2026-12-04",
+    "last_attempt": "2026-12-12",
     "last_success": "2026-11-27",
     "successful": false
   },
