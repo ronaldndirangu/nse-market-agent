@@ -1,14 +1,149 @@
 {
   "as_of": "2026-12-17",
-  "generated": "2026-12-16T21:40:43+00:00",
+  "generated": "2026-12-17T18:21:36+00:00",
   "ledger": {
     "code_sha": "aa79f0df4e3a",
     "date": "2026-12-17",
-    "differences": [],
+    "differences": [
+      {
+        "fields": [
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "ABSA"
+      },
+      {
+        "fields": [
+          "rank",
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "BAT"
+      },
+      {
+        "fields": [
+          "rank",
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "CARB"
+      },
+      {
+        "fields": [
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "COOP"
+      },
+      {
+        "fields": [
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "DTK"
+      },
+      {
+        "fields": [
+          "rank",
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "EABL"
+      },
+      {
+        "fields": [
+          "rank",
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "EQTY"
+      },
+      {
+        "fields": [
+          "rank",
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "IMH"
+      },
+      {
+        "fields": [
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "KCB"
+      },
+      {
+        "fields": [
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "KEGN"
+      },
+      {
+        "fields": [
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "KPLC"
+      },
+      {
+        "fields": [
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "NCBA"
+      },
+      {
+        "fields": [
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "SBIC"
+      },
+      {
+        "fields": [
+          "rank",
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "SCBK"
+      },
+      {
+        "fields": [
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "SCOM"
+      },
+      {
+        "fields": [
+          "price",
+          "base",
+          "mos"
+        ],
+        "ticker": "TOTL"
+      }
+    ],
     "path": "data/rankings/live/2026-12.csv",
     "rows": 16,
     "sha256": "77ca630fa07cac9f56b1a4b62b072df774b5e8224b6e1f3542ef55eaa898ec3f"
   },
-  "revision": "7a002d48c48d063904bf",
-  "snapshot": "snapshots/7a002d48c48d063904bf.json"
+  "revision": "be8c1cd92d071d79f564",
+  "snapshot": "snapshots/be8c1cd92d071d79f564.json"
 }
