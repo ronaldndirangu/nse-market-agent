@@ -1,4 +1,4 @@
-# NSE value report: 2026-12-12
+# NSE value report: 2026-12-18
 
 > **Not financial advice.** This report is generated automatically from public data and fixed rules. It is not financial advice, an offer, or a recommendation to buy or sell any security. Figures can be wrong or stale. Verify everything against company filings and consult a licensed adviser before investing.
 
@@ -23,7 +23,7 @@
 
 ## Data health
 
-**Degraded**. Expected closing session: 2026-12-11. Verified prices: 16/16. Announcements: current (last successful check 2026-12-12). Macro rates: stale (curated assumptions 2026-11-26; T-bill results 2026-12-03).
+**Degraded**. Expected closing session: 2026-12-18. Verified prices: 16/16. Announcements: current (last successful check 2026-12-18). Macro rates: stale (curated assumptions 2026-11-26; T-bill results 2026-12-03).
 
 Weekdays only; a delayed session can mean a public holiday or source lag.
 
@@ -47,22 +47,22 @@ Strict-rule flags require current critical evidence. A rule-based Buy with incom
 
 | # | Ticker | Price | Fair value low / base / high | MoS | Agree | Return p.a. bear / base / bull | Quality | Momentum | Research score | Verdict | Reason | Risk |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | BAT | KES 491.75 | 278.29 / 330.16 / 382.04 | -32.9% | 0/2 | -6.6% / -0.1% / 6.1% | pass | 15.1% | 0.58 | Avoid | Price above the middle estimate | Low |
-| 2 | EQTY | KES 95.50 | 46.26 / 99.52 / 138.08 | 4.2% | 1/5 | -13.0% / 13.0% / 27.8% | pass | 46.1% | 0.54 | Watch | Insufficient valuation cushion | High |
-| 3 | KCB | KES 88.00 | unclear | unclear | 2/5 | unclear | pass | 42.7% | 0.47 | Avoid | Cannot value reliably | High (incomplete) |
-| 4 | IMH | KES 78.00 | 29.50 / 45.52 / 81.50 | -41.6% | 0/5 | -20.7% / -7.2% / 14.0% | pass | 71.5% | 0.42 | Avoid | Price above the middle estimate | High |
-| 5 | KPLC | KES 20.85 | unclear | unclear | 1/2 | unclear | pass | 63.0% | 0.32 | Avoid | Cannot value reliably | High (incomplete) |
-| 6 | CARB | KES 33.85 | 16.37 / 17.88 / 19.38 | -47.2% | 0/2 | -13.2% / -9.1% / -5.1% | pass | 53.9% | 0.26 | Avoid | Price above the middle estimate | High |
-| 7 | ABSA | KES 31.10 | 16.25 / 21.68 / 28.44 | -30.3% | 0/5 | -10.4% / -0.1% / 10.8% | pass | 22.1% | 0.17 | Avoid | Price above the middle estimate | Moderate |
-| 8 | COOP | KES 36.55 | 20.45 / 27.71 / 33.97 | -24.2% | 0/5 | -8.2% / 2.9% / 11.7% | pass | 33.5% | 0.02 | Avoid | Price above the middle estimate | Moderate |
-| 9 | DTK | KES 180.00 | unclear | unclear | 2/5 | unclear | pass | 50.0% | -0.11 | Avoid | Cannot value reliably | High (incomplete) |
-| 10 | KEGN | KES 9.54 | 3.90 / 5.24 / 6.57 | -45.1% | 0/2 | -19.7% / -10.5% / -2.2% | pass | 6.0% | -0.32 | Avoid | Price above the middle estimate | High |
-| 11 | TOTL | KES 44.05 | 17.91 / 18.13 / 18.35 | -58.8% | 0/2 | -21.2% / -19.4% / -17.6% | pass | 7.5% | -0.34 | Avoid | Trading or data check failed | High (incomplete) |
-| 12 | SBIC | KES 270.25 | 179.38 / 199.72 / 237.52 | -26.1% | 0/5 | -2.1% / 3.0% / 10.6% | fail | 18.8% | -0.34 | Avoid | Business health check failed | Moderate |
-| 13 | SCOM | KES 33.65 | 9.64 / 12.68 / 15.71 | -62.3% | 0/2 | -26.8% / -18.8% / -11.6% | pass | 13.8% | -0.35 | Avoid | Price above the middle estimate | Moderate |
-| 14 | EABL | KES 277.25 | 72.22 / 92.53 / 112.83 | -66.6% | 0/2 | -29.8% / -22.6% / -16.1% | pass | 17.1% | -0.35 | Avoid | Price above the middle estimate | Moderate |
-| 15 | SCBK | KES 329.00 | 171.51 / 208.93 / 218.97 | -36.5% | 0/5 | -12.5% / -5.4% / -2.3% | pass | -2.5% | -0.38 | Avoid | Price above the middle estimate | Moderate |
-| 16 | NCBA | KES 88.75 | 62.26 / 92.77 / 102.81 | 4.5% | 1/5 | -0.3% / 15.0% / 20.9% | pass | 2.0% | -0.57 | Watch | Insufficient valuation cushion | Moderate |
+| 1 | EQTY | KES 93.25 | 46.22 / 99.39 / 134.84 | 6.6% | 1/5 | -12.3% / 13.9% / 27.9% | pass | 46.6% | 0.54 | Watch | Insufficient valuation cushion | High |
+| 2 | BAT | KES 485.25 | 278.19 / 330.05 / 381.91 | -32.0% | 0/2 | -6.1% / 0.4% / 6.7% | pass | 14.5% | 0.53 | Avoid | Price above the middle estimate | Low |
+| 3 | KCB | KES 85.75 | unclear | unclear | 3/5 | unclear | pass | 42.3% | 0.46 | Avoid | Cannot value reliably | High (incomplete) |
+| 4 | KPLC | KES 20.20 | unclear | unclear | 1/2 | unclear | pass | 66.2% | 0.39 | Avoid | Cannot value reliably | High (incomplete) |
+| 5 | COOP | KES 36.00 | 20.44 / 27.71 / 33.13 | -23.0% | 0/5 | -7.7% / 3.4% / 11.4% | pass | 51.6% | 0.34 | Avoid | Price above the middle estimate | Moderate |
+| 6 | CARB | KES 33.95 | 16.39 / 17.89 / 19.39 | -47.3% | 0/2 | -13.2% / -9.2% / -5.2% | pass | 53.2% | 0.22 | Avoid | Price above the middle estimate | High |
+| 7 | ABSA | KES 30.05 | 16.23 / 21.11 / 27.74 | -29.7% | 0/5 | -9.2% / 0.4% / 11.4% | pass | 23.5% | 0.19 | Avoid | Price above the middle estimate | Moderate |
+| 8 | IMH | KES 75.75 | 29.48 / 45.48 / 79.95 | -40.0% | 0/5 | -19.9% / -6.2% / 14.5% | pass | 64.7% | 0.10 | Avoid | Price above the middle estimate | High |
+| 9 | DTK | KES 183.75 | unclear | unclear | 2/5 | unclear | pass | 54.7% | -0.06 | Avoid | Cannot value reliably | High (incomplete) |
+| 10 | KEGN | KES 9.44 | 3.90 / 5.24 / 6.57 | -44.5% | 0/2 | -19.4% / -10.1% / -1.8% | pass | 12.9% | -0.22 | Avoid | Price above the middle estimate | High |
+| 11 | SCOM | KES 32.45 | 9.63 / 12.66 / 15.69 | -61.0% | 0/2 | -25.8% / -17.7% / -10.4% | pass | 17.0% | -0.28 | Avoid | Price above the middle estimate | Moderate |
+| 12 | TOTL | KES 44.10 | 17.92 / 18.14 / 18.37 | -58.9% | 0/2 | -21.2% / -19.4% / -17.6% | pass | 10.2% | -0.32 | Avoid | Trading or data check failed | High (incomplete) |
+| 13 | SCBK | KES 330.00 | 171.62 / 209.06 / 219.12 | -36.6% | 0/5 | -12.6% / -5.5% / -2.4% | pass | -2.7% | -0.42 | Avoid | Price above the middle estimate | Moderate |
+| 14 | SBIC | KES 268.00 | 179.34 / 199.65 / 231.29 | -25.5% | 0/5 | -1.8% / 3.3% / 10.1% | fail | 14.6% | -0.44 | Avoid | Business health check failed | Low |
+| 15 | EABL | KES 281.25 | 72.29 / 92.64 / 112.99 | -67.1% | 0/2 | -30.2% / -23.0% / -16.5% | pass | 11.6% | -0.47 | Avoid | Price above the middle estimate | Moderate |
+| 16 | NCBA | KES 87.00 | 62.06 / 92.47 / 100.40 | 6.3% | 1/5 | 0.4% / 15.7% / 20.9% | pass | 2.9% | -0.57 | Watch | Insufficient valuation cushion | Moderate |
 
 Independent research rank = 0.3 z(dividend yield) + 0.1 z(margin of safety) + 0.4 z(momentum) + 0.2 z(quality). It ranks all stocks, including Avoids, and does not set entry verdicts. The ranking track record tests this score, not the Buy rules.
 
@@ -70,13 +70,13 @@ Independent research rank = 0.3 z(dividend yield) + 0.1 z(margin of safety) + 0.
 
 A stock is marked **Strict checks passed** only when all four stricter checks pass: at least 3 valuation models agree on 15% or more upside (Valuation), the quality gate passes with a score of 0.67 or more (Quality), the liquidity, freshness and history screen passes (Screen), and the base return beats the 12.64% hurdle (Return). Risk level is rated separately from seven factors and never changes the valuation or return thresholds. These flags also require current critical live evidence. Agreement of methods is not a probability of profit.
 
-No stock qualifies on 2026-12-12. The closest candidates and the gates they miss:
+No stock qualifies on 2026-12-18. The closest candidates and the gates they miss:
 
 | Ticker | Tier | Gates passed | Missing | Risk |
 |---|---|---|---|---|
 | EQTY | Watch | 3 of 4 | Valuation: 1 of 5 models show at least 15% upside, needs 3; Macro rates: stale | High |
 | NCBA | Watch | 2 of 4 | Valuation: 1 of 5 models show at least 15% upside, needs 3; Quality: quality gate pass, score 0.55, needs pass and 0.67; Macro rates: stale | Moderate |
-| BAT | Avoid | 2 of 4 | Valuation: only 2 models apply to this company and the flag needs 3 to agree (sector P/E and P/B need 3 sourced peers); Return: base return -0.1% against the 12.64% hurdle; Macro rates: stale | Low |
+| BAT | Avoid | 2 of 4 | Valuation: only 2 models apply to this company and the flag needs 3 to agree (sector P/E and P/B need 3 sourced peers); Return: base return 0.4% against the 12.64% hurdle; Macro rates: stale | Low |
 
 ### Risk profile
 
@@ -84,12 +84,12 @@ Each factor is rated Low, Moderate or High from fixed thresholds in `data/settin
 
 | Ticker | Risk | Volatility | Beta | Liquidity | Downside | Valuation spread | Balance sheet | Events |
 |---|---|---|---|---|---|---|---|---|
-| EQTY | High | Moderate (31%) | Moderate (1.06) | Low (KES 145.1M) | High (-13.0%) | High (3.0x) | Low (NPL 9.5%) | Low (none) |
-| NCBA | Moderate | Low (23%) | Low (0.80) | Moderate (KES 14.9M) | Moderate (-0.3%) | Moderate (1.7x) | Moderate (NPL 10.5%) | Low (none) |
-| BAT | Low | Low (24%) | Low (0.59) | Moderate (KES 6.4M) | Moderate (-6.6%) | Low (1.4x) | Low (Z'' 7.09) | Low (none) |
-| KCB | High (incomplete) | Moderate (28%) | High (1.33) | Low (KES 68.9M) | unclear | High (5.1x) | Moderate (NPL 15.1%) | Low (none) |
-| IMH | High | Moderate (31%) | Moderate (1.13) | Low (KES 21.4M) | High (-20.7%) | High (2.8x) | Low (NPL 9.0%) | Low (none) |
-| KPLC | High (incomplete) | High (36%) | High (1.71) | Moderate (KES 17.8M) | unclear | High (5.9x) | n/a | Low (none) |
+| EQTY | High | Moderate (31%) | Moderate (1.06) | Low (KES 146.4M) | High (-12.3%) | High (2.9x) | Low (NPL 9.5%) | Low (none) |
+| NCBA | Moderate | Low (24%) | Moderate (0.81) | Moderate (KES 18.3M) | Low (+0.4%) | Moderate (1.6x) | Moderate (NPL 10.5%) | Low (none) |
+| BAT | Low | Low (24%) | Low (0.59) | Moderate (KES 6.6M) | Moderate (-6.1%) | Low (1.4x) | Low (Z'' 7.09) | Low (none) |
+| KCB | High (incomplete) | Moderate (28%) | High (1.32) | Low (KES 64.4M) | unclear | High (5.0x) | Moderate (NPL 15.1%) | Low (none) |
+| KPLC | High (incomplete) | Moderate (35%) | High (1.71) | Moderate (KES 16.7M) | unclear | High (5.9x) | n/a | Low (none) |
+| COOP | Moderate | Moderate (29%) | Moderate (1.01) | Low (KES 24.3M) | Moderate (-7.7%) | Moderate (1.6x) | Moderate (NPL 13.9%) | Low (none) |
 
 ## Picks
 
@@ -98,19 +98,19 @@ No counter passed every rule this week. The closest candidates follow.
 ### Equity Group Holdings (EQTY): Watch, High risk
 
 - **Verdict: Watch. Insufficient valuation cushion.**
-- **Why:** The middle case is 13.0% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock. 1 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.
-- **What would change it:** With every estimate held fixed, the valuation cushion rule passes at KES 86.54 or lower. This is a conditional rule threshold, not a price target or a Buy instruction. Peer prices, bond yields and new filings can move the estimates. All other entry and evidence checks still apply.
+- **Why:** The middle case is 13.9% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock. 1 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.
+- **What would change it:** With every estimate held fixed, the valuation cushion rule passes at KES 86.42 or lower. This is a conditional rule threshold, not a price target or a Buy instruction. Peer prices, bond yields and new filings can move the estimates. All other entry and evidence checks still apply.
 - **What to verify:** Read the annual filing and any more recent interim results; verify earnings, dividends and share changes. Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy. Macro rates: stale
 - **Already own it?** These entry rules do not decide whether to sell an existing holding.
-- **Valuation:** last close KES 95.50 on 2026-12-11. Fair value range KES 46.26 to KES 138.08, base KES 99.52, a margin of safety of 4.2%. 1 of 5 models value it at least 15% above the price (needs 3).
-- **Models:** Peer earnings multiple KES 138.08 (agrees); Peer book-value multiple KES 101.59; Bank book-value model KES 99.52; Earnings power KES 69.84; Dividend model KES 46.26.
-- **Inputs:** FY2025 results: EPS KES 19.07, book value per share KES 82.02, DPS KES 5.75. P/E 5.0, P/B 1.16. Average ROE 23.1%, sustainable growth 7.0%, cost of equity 20.3% (beta 1.06).
-- **Projected annual return over 3 years (net of costs and withholding tax):** bear -13.0%, base 13.0%, bull 27.8%. Net dividend yield 5.7%. The 364-day T-bill nets 7.6%; the buy hurdle is 12.6%.
+- **Valuation:** last close KES 93.25 on 2026-12-18. Fair value range KES 46.22 to KES 134.84, base KES 99.39, a margin of safety of 6.6%. 1 of 5 models value it at least 15% above the price (needs 3).
+- **Models:** Peer earnings multiple KES 134.84 (agrees); Bank book-value model KES 99.44; Peer book-value multiple KES 99.39; Earnings power KES 69.80; Dividend model KES 46.22.
+- **Inputs:** FY2025 results: EPS KES 19.07, book value per share KES 82.02, DPS KES 5.75. P/E 4.9, P/B 1.14. Average ROE 23.1%, sustainable growth 7.0%, cost of equity 20.3% (beta 1.06).
+- **Projected annual return over 3 years (net of costs and withholding tax):** bear -12.3%, base 13.9%, bull 27.9%. Net dividend yield 5.9%. The 364-day T-bill nets 7.6%; the buy hurdle is 12.6%.
 - **Quality:** Piotroski 5/5 signals, NPL ratio 9.5%, change -1.0pp (ok); quality gate passes.
-- **Momentum (average of 6 and 12 month returns, skipping the last month):** 46.1%.
-- **Risk profile: High.** High risk: bear case -13.0% a year; fair value spread 3.0x (46.3 to 138.1); volatility 31% (+1 more).
+- **Momentum (average of 6 and 12 month returns, skipping the last month):** 46.6%.
+- **Risk profile: High.** High risk: bear case -12.3% a year; fair value spread 2.9x (46.2 to 134.8); volatility 31% (+1 more).
 - **Risks:**
-  - Bear case (-13.0%) trails the net T-bill yield (7.6%).
+  - Bear case (-12.3%) trails the net T-bill yield (7.6%).
   - Models disagree widely (high fair value is more than twice the low).
   - Kenyan market risks: shilling depreciation, interest-rate and tax policy changes, thin trading.
 - **Source:** [FY2025 results](https://www.use.or.ug/uploads/46d239d2-356e-4c5c-a297-7ed44d72f790.pdf)
@@ -118,20 +118,20 @@ No counter passed every rule this week. The closest candidates follow.
 ### NCBA Group (NCBA): Watch, Moderate risk
 
 - **Verdict: Watch. Insufficient valuation cushion.**
-- **Why:** The middle case is 15.0% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock. 1 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.
-- **What would change it:** With every estimate held fixed, the valuation cushion rule passes at KES 80.66 or lower. This is a conditional rule threshold, not a price target or a Buy instruction. Peer prices, bond yields and new filings can move the estimates. All other entry and evidence checks still apply.
+- **Why:** The middle case is 15.7% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock. 1 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.
+- **What would change it:** With every estimate held fixed, the valuation cushion rule passes at KES 80.41 or lower. This is a conditional rule threshold, not a price target or a Buy instruction. Peer prices, bond yields and new filings can move the estimates. All other entry and evidence checks still apply.
 - **What to verify:** Read the annual filing and any more recent interim results; verify earnings, dividends and share changes. Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy. Macro rates: stale
 - **Already own it?** These entry rules do not decide whether to sell an existing holding.
-- **Valuation:** last close KES 88.75 on 2026-12-11. Fair value range KES 62.26 to KES 102.81, base KES 92.77, a margin of safety of 4.5%. 1 of 5 models value it at least 15% above the price (needs 3).
-- **Models:** Peer earnings multiple KES 102.81 (agrees); Peer book-value multiple KES 95.82; Bank book-value model KES 92.77; Earnings power KES 70.30; Dividend model KES 62.26.
-- **Inputs:** FY2025 results: EPS KES 14.20, book value per share KES 77.36, DPS KES 7.10. P/E 6.2, P/B 1.15. Average ROE 21.6%, sustainable growth 7.0%, cost of equity 19.2% (beta 0.80).
-- **Projected annual return over 3 years (net of costs and withholding tax):** bear -0.3%, base 15.0%, bull 20.9%. Net dividend yield 7.6%. The 364-day T-bill nets 7.6%; the buy hurdle is 12.6%.
+- **Valuation:** last close KES 87.00 on 2026-12-18. Fair value range KES 62.06 to KES 100.40, base KES 92.47, a margin of safety of 6.3%. 1 of 5 models value it at least 15% above the price (needs 3).
+- **Models:** Peer earnings multiple KES 100.40 (agrees); Peer book-value multiple KES 93.75; Bank book-value model KES 92.47; Earnings power KES 70.16; Dividend model KES 62.06.
+- **Inputs:** FY2025 results: EPS KES 14.20, book value per share KES 77.36, DPS KES 7.10. P/E 6.1, P/B 1.12. Average ROE 21.6%, sustainable growth 7.0%, cost of equity 19.2% (beta 0.81).
+- **Projected annual return over 3 years (net of costs and withholding tax):** bear 0.4%, base 15.7%, bull 20.9%. Net dividend yield 7.8%. The 364-day T-bill nets 7.6%; the buy hurdle is 12.6%.
 - **Quality:** Piotroski 3/5 signals, NPL ratio 10.5%, change +0.3pp (rising); quality gate passes.
-- **Momentum (average of 6 and 12 month returns, skipping the last month):** 2.0%.
-- **Risk profile: Moderate.** Moderate risk: turnover KES 14.9M a day; bear case -0.3% a year; fair value spread 1.7x (62.3 to 102.8) (+1 more).
+- **Momentum (average of 6 and 12 month returns, skipping the last month):** 2.9%.
+- **Risk profile: Moderate.** Moderate risk: beta 0.81; turnover KES 18.3M a day; fair value spread 1.6x (62.1 to 100.4) (+1 more).
 - **Risks:**
   - NPL ratio rising to 10.5%
-  - Bear case (-0.3%) trails the net T-bill yield (7.6%).
+  - Bear case (0.4%) trails the net T-bill yield (7.6%).
   - Kenyan market risks: shilling depreciation, interest-rate and tax policy changes, thin trading.
 - **Source:** [FY2025 results](https://ncbagroup.com/wp-content/uploads/2026/06/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf)
 
@@ -139,7 +139,7 @@ No counter passed every rule this week. The closest candidates follow.
 
 | Ticker | Reason |
 |---|---|
-| TOTL | illiquid (avg turnover KES 490,035) |
+| TOTL | illiquid (avg turnover KES 460,098) |
 | SBIC | Piotroski 2/5 below gate |
 | BRIT | Insurer: needs embedded-value model (not built) |
 | JUB | Insurer: needs embedded-value model (not built) |
