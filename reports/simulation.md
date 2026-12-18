@@ -2,22 +2,22 @@
 
 > **Not financial advice.** This report is generated automatically from public data and fixed rules. It is not financial advice, an offer, or a recommendation to buy or sell any security. Figures can be wrong or stale. Verify everything against company filings and consult a licensed adviser before investing.
 
-Basket (top 3 ranked (no undervalued picks this week)): **BAT, EQTY, KCB**, equal weight, as of 2026-12-12.
+Basket (top 3 ranked (no undervalued picks this week)): **EQTY, BAT, KCB**, equal weight, as of 2026-12-18.
 
-Weekly basket returns from 2016-W52 to 2026-W50 (520 weeks) are resampled in 4-week blocks to keep short-term momentum and volatility clustering. Each path adds the basket's net dividend yield (7.9%) and one round trip of trading costs. Results are annualised.
+Weekly basket returns from 2017-W01 to 2026-W51 (520 weeks) are resampled in 4-week blocks to keep short-term momentum and volatility clustering. Each path adds the basket's net dividend yield (8.0%) and one round trip of trading costs. Results are annualised.
 
 - **History:** repeats the basket's own past drift and volatility.
-- **Valuation-anchored:** keeps the historical volatility but centres the drift on the engine's base projection (9.2% a year).
+- **Valuation-anchored:** keeps the historical volatility but centres the drift on the engine's base projection (10.1% a year).
 - Net 364-day T-bill: 7.64%.
 
 | Model | Horizon | P5 | P25 | Median | P75 | P95 | P(beat T-bill) | P(loss) |
 |---|---|---|---|---|---|---|---|---|
-| History | 1y | -20.9% | -1.4% | 14.4% | 33.0% | 62.5% | 60% | 27% |
-| History | 3y | -7.3% | 5.7% | 15.5% | 25.8% | 42.9% | 70% | 13% |
-| History | 5y | -2.2% | 8.3% | 16.0% | 24.2% | 37.4% | 76% | 8% |
-| Valuation-anchored | 1y | -25.1% | -6.5% | 8.4% | 26.0% | 54.0% | 51% | 36% |
-| Valuation-anchored | 3y | -12.2% | 0.2% | 9.5% | 19.2% | 35.4% | 55% | 25% |
-| Valuation-anchored | 5y | -7.4% | 2.6% | 9.9% | 17.7% | 30.2% | 58% | 19% |
+| History | 1y | -22.3% | -1.5% | 14.0% | 32.0% | 63.5% | 61% | 27% |
+| History | 3y | -7.4% | 5.7% | 15.8% | 26.5% | 43.6% | 71% | 14% |
+| History | 5y | -2.2% | 8.2% | 15.9% | 24.0% | 37.4% | 76% | 8% |
+| Valuation-anchored | 1y | -25.5% | -5.5% | 9.4% | 26.7% | 56.9% | 53% | 34% |
+| Valuation-anchored | 3y | -11.2% | 1.5% | 11.1% | 21.3% | 37.8% | 60% | 21% |
+| Valuation-anchored | 5y | -6.1% | 3.8% | 11.2% | 19.0% | 31.9% | 63% | 15% |
 
 ## Stress tests
 

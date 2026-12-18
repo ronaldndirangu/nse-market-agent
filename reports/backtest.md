@@ -27,15 +27,15 @@ The size-weighted covered basket, price only, returned 6.9% a year against 6.4% 
 
 ## What a fixed mix would have become
 
-KES 250,000 invested on 2019-06-01 in the size-weighted covered basket and 91-day T-bills, rebalanced monthly after costs. KES 250,000 is the smallest round amount that buys whole shares of every covered stock at today's weights with under 1% left over.
+KES 100,000 invested on 2019-06-01 in the size-weighted covered basket and 91-day T-bills, rebalanced monthly after costs. KES 100,000 is the smallest round amount that buys whole shares of every covered stock at today's weights with under 1% left over.
 
 | Mix | Value on 2026-12-01 | Return a year | Worst fall |
 |---|---|---|---|
-| 0% stocks, 100% T-bills | KES 449,330 | 8.1% | 0.0% |
-| 25% stocks, 75% T-bills | KES 495,014 | 9.5% | -5.0% |
-| 50% stocks, 50% T-bills | KES 538,226 | 10.8% | -21.0% |
-| 75% stocks, 25% T-bills | KES 577,283 | 11.8% | -35.5% |
-| 100% stocks, 0% T-bills | KES 608,681 | 12.6% | -47.7% |
+| 0% stocks, 100% T-bills | KES 179,732 | 8.1% | 0.0% |
+| 25% stocks, 75% T-bills | KES 198,006 | 9.5% | -5.0% |
+| 50% stocks, 50% T-bills | KES 215,290 | 10.8% | -21.0% |
+| 75% stocks, 25% T-bills | KES 230,913 | 11.8% | -35.5% |
+| 100% stocks, 0% T-bills | KES 243,473 | 12.6% | -47.7% |
 
 These illustrate fixed rules and are the same for every reader. They are not a recommended mix.
 

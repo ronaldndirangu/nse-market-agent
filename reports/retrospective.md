@@ -2,7 +2,7 @@
 
 > **Not financial advice.** This report is generated automatically from public data and fixed rules. It is not financial advice, an offer, or a recommendation to buy or sell any security. Figures can be wrong or stale. Verify everything against company filings and consult a licensed adviser before investing.
 
-Generated 2026-12-12. Prices through 2026-12-11. Reconstructed rankings cover 118 month starts (first 2017-03-01); the live ledger covers 20 days (first 2026-11-11).
+Generated 2026-12-18. Prices through 2026-12-18. Reconstructed rankings cover 118 month starts (first 2017-03-01); the live ledger covers 22 days (first 2026-11-11).
 
 ## Forward scorecard
 
@@ -12,7 +12,7 @@ Each ranking date, the top 5 by composite score is held for 1, 3, 6 and 12 month
 
 | Horizon | Windows | Top 5 | Universe (EW) | NASI | Excess | Hit rate | Rank IC | Inside bear-bull |
 |---|---|---|---|---|---|---|---|---|
-| 1m | 1 | -2.4% | -3.0% | 0.0% | 0.6% | 60% | -0.288 | 12% (69% below, 19% above, n=16) |
+| 1m | 5 | -4.9% | -4.1% | 0.0% | -0.8% | 32% | -0.446 | 14% (71% below, 15% above, n=80) |
 | 3m | 0 | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
 | 6m | 0 | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
 | 12m | 0 | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
