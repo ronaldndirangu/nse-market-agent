@@ -1,8 +1,8 @@
 {
   "announcements": {
     "error": null,
-    "last_attempt": "2026-12-18T21:53:08+03:00",
-    "last_success": "2026-12-18T21:53:08+03:00",
+    "last_attempt": "2026-12-22T00:43:28+03:00",
+    "last_success": "2026-12-22T00:43:28+03:00",
     "successful": true
   },
   "cbk_history": {
@@ -14,23 +14,26 @@
   "official": {
     "cbk": {
       "error": "CBK results links are missing",
-      "last_attempt": "2026-12-18T21:49:12+03:00",
+      "last_attempt": "2026-12-22T00:43:27+03:00",
       "last_success": "2026-12-03T18:49:12+03:00",
       "successful": false
     },
     "knbs": {
       "error": "HTTPSConnectionPool(host='www.knbs.or.ke', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))",
-      "last_attempt": "2026-12-18T21:49:17+03:00",
+      "last_attempt": "2026-12-22T00:43:27+03:00",
       "last_success": "2026-11-12T23:59:55+03:00",
       "successful": false
     }
   },
   "prices": {
-    "consecutive_failures": 0,
-    "errors": [],
-    "last_attempt": "2026-12-18T21:53:05+03:00",
+    "consecutive_failures": 1,
+    "errors": [
+      "nse: 500 Server Error: Internal Server Error for url: https://nsenairobi.nse.co.ke/nseticker/api/v1/ticker",
+      "afx: HTTPSConnectionPool(host='afx.kwayisi.org', port=443): Max retries exceeded with url: /nse/ (Caused by NewConnectionError(\"HTTPSConnection(host='afx.kwayisi.org', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    ],
+    "last_attempt": "2026-12-22T00:43:26+03:00",
     "last_success": "2026-12-18T21:53:05+03:00",
-    "source": "nse",
-    "successful": true
+    "source": "cache",
+    "successful": false
   }
 }
