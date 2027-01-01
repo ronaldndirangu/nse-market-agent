@@ -2,18 +2,18 @@
 
 > **Not financial advice.** This report is generated automatically from public data and fixed rules. It is not financial advice, an offer, or a recommendation to buy or sell any security. Figures can be wrong or stale. Verify everything against company filings and consult a licensed adviser before investing.
 
-Monthly rebalance from 2019-06-01 to 2026-12-25 (91 months). At each date the engine only sees annual results published by then and the CBK T-bill rates published before each month start (the Buy hurdle uses the 364-day rate; cash earns the 91-day rate after 15% tax).
+Monthly rebalance from 2019-06-01 to 2027-01-01 (91 months). At each date the engine only sees annual results published by then and the CBK T-bill rates published before each month start (the Buy hurdle uses the 364-day rate; cash earns the 91-day rate after 15% tax).
 
 ## Result
 
-**The Buy rule did not clearly beat or trail the covered stocks weighted by company size: 11.0% a year against 12.6% after trading costs, with a worst fall of -8.2% against -47.7%. The 95% range for the yearly difference is -16.7 points to +10.6 points.**
+**The Buy rule did not clearly beat or trail the covered stocks weighted by company size: 11.0% a year against 12.7% after trading costs, with a worst fall of -8.2% against -47.7%. The 95% range for the yearly difference is -16.8 points to +10.4 points.**
 
 | Strategy | Return a year after costs | Before costs | Volatility | Worst fall | Turnover a year |
 |---|---|---|---|---|---|
 | Buy rule (T-bills when there is no Buy) | 11.0% | 14.9% | 7.3% | -8.2% | 1.85x |
-| Top 3 by research score | 14.9% | 31.0% | 23.3% | -52.4% | 7.17x |
-| Covered stocks, weighted by company size | 12.6% | 13.0% | 22.2% | -47.7% | 0.21x |
-| Covered stocks, equal weights | 19.5% | 21.0% | 17.4% | -25.8% | 0.68x |
+| Top 3 by research score | 15.1% | 31.4% | 23.3% | -52.4% | 7.17x |
+| Covered stocks, weighted by company size | 12.7% | 13.2% | 22.2% | -47.7% | 0.21x |
+| Covered stocks, equal weights | 19.7% | 21.2% | 17.4% | -25.8% | 0.68x |
 | NASI, all listed shares (price only, no dividends or costs) | 6.3% | 6.3% | 20.0% | -51.4% | n/a |
 | 91-day T-bills after tax | 8.1% | 8.1% | n/a | 0.0% | 0.00x |
 
@@ -23,19 +23,19 @@ Monthly rebalance from 2019-06-01 to 2026-12-25 (91 months). At each date the en
 
 ## Benchmark check
 
-The size-weighted covered basket, price only, returned 7.0% a year against 6.3% for NASI: a gap of +0.7 points and a tracking error of 4.6%. **Passed** (limits: 1.5% gap, 6.0% tracking error). A close match means the 16 covered stocks stand in reasonably for the whole market.
+The size-weighted covered basket, price only, returned 7.1% a year against 6.3% for NASI: a gap of +0.8 points and a tracking error of 4.6%. **Passed** (limits: 1.5% gap, 6.0% tracking error). A close match means the 16 covered stocks stand in reasonably for the whole market.
 
 ## What a fixed mix would have become
 
 KES 250,000 invested on 2019-06-01 in the size-weighted covered basket and 91-day T-bills, rebalanced monthly after costs. KES 250,000 is the smallest round amount that buys whole shares of every covered stock at today's weights with under 1% left over.
 
-| Mix | Value on 2026-12-25 | Return a year | Worst fall |
+| Mix | Value on 2027-01-01 | Return a year | Worst fall |
 |---|---|---|---|
 | 0% stocks, 100% T-bills | KES 452,121 | 8.1% | 0.0% |
-| 25% stocks, 75% T-bills | KES 498,682 | 9.5% | -5.0% |
-| 50% stocks, 50% T-bills | KES 542,868 | 10.8% | -21.0% |
-| 75% stocks, 25% T-bills | KES 582,975 | 11.8% | -35.5% |
-| 100% stocks, 0% T-bills | KES 615,445 | 12.6% | -47.7% |
+| 25% stocks, 75% T-bills | KES 499,730 | 9.6% | -5.0% |
+| 50% stocks, 50% T-bills | KES 545,149 | 10.8% | -21.0% |
+| 75% stocks, 25% T-bills | KES 586,643 | 11.9% | -35.5% |
+| 100% stocks, 0% T-bills | KES 620,603 | 12.7% | -47.7% |
 
 These illustrate fixed rules and are the same for every reader. They are not a recommended mix.
 
@@ -45,10 +45,10 @@ Each rule below is frozen and compared with the size-weighted basket. None chang
 
 | Experiment | Return a year | Gain over basket | 95% range | Signal months | Gain at 2.10% | Live months | Status |
 |---|---|---|---|---|---|---|---|
-| Covered basket with Buy stocks at double weight | 12.7% | 0.0 points | -0.4 points to +0.5 points | 15 | -0.1 points | 1 | Not adopted (0 of 4 checks met) |
-| Covered basket without stocks priced above their high fair value | 17.0% | +3.6 points | -6.7 points to +13.0 points | 91 | +3.1 points | 1 | Not adopted (2 of 4 checks met) |
-| Buy rule that keeps a stock until it reaches its base fair value | 23.3% | +7.9 points | -4.7 points to +20.7 points | 30 | +7.5 points | 1 | Not adopted (2 of 4 checks met) |
-| Buy-stock tilt, rebalanced every three months | 12.6% | -0.1 points | -0.4 points to +0.2 points | 2 | -0.1 points | 1 | Not adopted (0 of 4 checks met) |
+| Covered basket with Buy stocks at double weight | 12.8% | 0.0 points | -0.4 points to +0.5 points | 15 | -0.1 points | 2 | Not adopted (0 of 4 checks met) |
+| Covered basket without stocks priced above their high fair value | 17.5% | +3.9 points | -6.4 points to +13.5 points | 91 | +3.5 points | 2 | Not adopted (2 of 4 checks met) |
+| Buy rule that keeps a stock until it reaches its base fair value | 23.3% | +7.7 points | -4.7 points to +20.5 points | 30 | +7.4 points | 2 | Not adopted (2 of 4 checks met) |
+| Buy-stock tilt, rebalanced every three months | 12.7% | -0.1 points | -0.4 points to +0.2 points | 2 | -0.1 points | 2 | Not adopted (0 of 4 checks met) |
 
 Both halves of this history have already been seen, so a split-half result could only veto a rule. The live shadow log is the only untouched test: it began in 2026-11.
 
@@ -67,7 +67,7 @@ Both halves of this history have already been seen, so a split-half result could
 
 | Month | Buys | Buy rule | Size-weighted | Equal | NASI | Cash rate | Hurdle |
 |---|---|---|---|---|---|---|---|
-| 2026-12-01 | cash | 0.6% | 1.1% | -0.1% | 0.0% | 7.45% | 12.70% |
+| 2026-12-01 | cash | 0.6% | 2.0% | 1.0% | 0.0% | 7.45% | 12.70% |
 | 2026-11-01 | cash | 0.6% | -0.2% | -1.0% | 0.0% | 7.45% | 12.70% |
 | 2026-10-01 | cash | 0.6% | -6.4% | -4.6% | -3.0% | 7.45% | 12.70% |
 | 2026-09-01 | cash | 0.6% | -2.1% | -0.7% | -2.3% | 7.46% | 12.68% |

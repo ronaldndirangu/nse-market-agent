@@ -2,26 +2,26 @@
   "attribution": {
     "12": {
       "counts": {
-        "caught": 237,
+        "caught": 239,
         "event": 45,
-        "macro": 66,
+        "macro": 69,
         "missing data": 76,
         "signal miss": 118,
         "turnaround": 3
       },
       "flag_n": {
-        "dividend_yield": 545,
-        "low_volatility": 545,
-        "margin_of_safety": 446,
-        "momentum": 545,
-        "quality": 446
+        "dividend_yield": 550,
+        "low_volatility": 550,
+        "margin_of_safety": 451,
+        "momentum": 550,
+        "quality": 451
       },
       "flag_rate": {
-        "dividend_yield": 0.5706422018348624,
-        "low_volatility": 0.5339449541284403,
-        "margin_of_safety": 0.3834080717488789,
-        "momentum": 0.46788990825688076,
-        "quality": 0.594170403587444
+        "dividend_yield": 0.5672727272727273,
+        "low_volatility": 0.5363636363636364,
+        "margin_of_safety": 0.3902439024390244,
+        "momentum": 0.4672727272727273,
+        "quality": 0.5898004434589801
       },
       "rows": [
         {
@@ -7819,32 +7819,105 @@
           "start": "2025-12-01",
           "ticker": "SBIC",
           "why": "ranked 4 of 16"
+        },
+        {
+          "class": "macro",
+          "end": "2027-01-01",
+          "rank": 11,
+          "ranked": 16,
+          "return": 0.8348056537102473,
+          "signals": [
+            "margin_of_safety",
+            "low_volatility"
+          ],
+          "start": "2026-01-01",
+          "ticker": "IMH",
+          "why": "over 70% of the universe moved more than 10% the same way"
+        },
+        {
+          "class": "caught",
+          "end": "2027-01-01",
+          "rank": 5,
+          "ranked": 16,
+          "return": 0.7134657836644593,
+          "signals": [
+            "margin_of_safety",
+            "quality",
+            "momentum",
+            "low_volatility"
+          ],
+          "start": "2026-01-01",
+          "ticker": "DTK",
+          "why": "ranked 5 of 16"
+        },
+        {
+          "class": "macro",
+          "end": "2027-01-01",
+          "rank": 10,
+          "ranked": 16,
+          "return": 0.6837160751565761,
+          "signals": [
+            "margin_of_safety",
+            "dividend_yield",
+            "low_volatility"
+          ],
+          "start": "2026-01-01",
+          "ticker": "COOP",
+          "why": "over 70% of the universe moved more than 10% the same way"
+        },
+        {
+          "class": "macro",
+          "end": "2027-01-01",
+          "rank": 14,
+          "ranked": 16,
+          "return": 0.5837078651685395,
+          "signals": [
+            "margin_of_safety",
+            "low_volatility"
+          ],
+          "start": "2026-01-01",
+          "ticker": "EQTY",
+          "why": "over 70% of the universe moved more than 10% the same way"
+        },
+        {
+          "class": "caught",
+          "end": "2027-01-01",
+          "rank": 2,
+          "ranked": 16,
+          "return": 0.5761029411764704,
+          "signals": [
+            "margin_of_safety",
+            "momentum"
+          ],
+          "start": "2026-01-01",
+          "ticker": "KPLC",
+          "why": "ranked 2 of 16"
         }
       ],
-      "winners": 545
+      "winners": 550
     },
     "3": {
       "counts": {
-        "caught": 210,
+        "caught": 212,
         "event": 18,
         "macro": 38,
         "missing data": 121,
-        "signal miss": 190,
+        "signal miss": 193,
         "turnaround": 13
       },
       "flag_n": {
-        "dividend_yield": 590,
-        "low_volatility": 590,
-        "margin_of_safety": 461,
-        "momentum": 590,
-        "quality": 461
+        "dividend_yield": 595,
+        "low_volatility": 595,
+        "margin_of_safety": 466,
+        "momentum": 595,
+        "quality": 466
       },
       "flag_rate": {
-        "dividend_yield": 0.46440677966101696,
-        "low_volatility": 0.5372881355932203,
-        "margin_of_safety": 0.403470715835141,
-        "momentum": 0.4610169491525424,
-        "quality": 0.5509761388286334
+        "dividend_yield": 0.46554621848739497,
+        "low_volatility": 0.5378151260504201,
+        "margin_of_safety": 0.40987124463519314,
+        "momentum": 0.46218487394957986,
+        "quality": 0.5493562231759657
       },
       "rows": [
         {
@@ -16168,32 +16241,108 @@
           "start": "2026-09-01",
           "ticker": "NCBA",
           "why": "ranked outside the top 5 on available signals"
+        },
+        {
+          "class": "signal miss",
+          "end": "2027-01-01",
+          "rank": 13,
+          "ranked": 16,
+          "return": 0.06599378881987583,
+          "signals": [
+            "margin_of_safety",
+            "dividend_yield",
+            "low_volatility"
+          ],
+          "start": "2026-10-01",
+          "ticker": "SCBK",
+          "why": "ranked outside the top 5 on available signals"
+        },
+        {
+          "class": "caught",
+          "end": "2027-01-01",
+          "rank": 3,
+          "ranked": 16,
+          "return": 0.05420054200542013,
+          "signals": [
+            "margin_of_safety",
+            "quality",
+            "momentum",
+            "dividend_yield",
+            "low_volatility"
+          ],
+          "start": "2026-10-01",
+          "ticker": "COOP",
+          "why": "ranked 3 of 16"
+        },
+        {
+          "class": "signal miss",
+          "end": "2027-01-01",
+          "rank": 14,
+          "ranked": 16,
+          "return": 0.01412429378531077,
+          "signals": [
+            "margin_of_safety",
+            "dividend_yield"
+          ],
+          "start": "2026-10-01",
+          "ticker": "NCBA",
+          "why": "ranked outside the top 5 on available signals"
+        },
+        {
+          "class": "caught",
+          "end": "2027-01-01",
+          "rank": 1,
+          "ranked": 16,
+          "return": -0.013586956521739135,
+          "signals": [
+            "margin_of_safety",
+            "quality",
+            "momentum"
+          ],
+          "start": "2026-10-01",
+          "ticker": "KCB",
+          "why": "ranked 1 of 16"
+        },
+        {
+          "class": "signal miss",
+          "end": "2027-01-01",
+          "rank": 9,
+          "ranked": 16,
+          "return": -0.01851851851851849,
+          "signals": [
+            "margin_of_safety",
+            "momentum",
+            "low_volatility"
+          ],
+          "start": "2026-10-01",
+          "ticker": "DTK",
+          "why": "ranked outside the top 5 on available signals"
         }
       ],
-      "winners": 590
+      "winners": 595
     },
     "6": {
       "counts": {
-        "caught": 214,
+        "caught": 217,
         "event": 32,
         "macro": 82,
         "missing data": 100,
-        "signal miss": 137,
+        "signal miss": 139,
         "turnaround": 10
       },
       "flag_n": {
-        "dividend_yield": 575,
-        "low_volatility": 575,
-        "margin_of_safety": 461,
-        "momentum": 575,
-        "quality": 461
+        "dividend_yield": 580,
+        "low_volatility": 580,
+        "margin_of_safety": 466,
+        "momentum": 580,
+        "quality": 466
       },
       "flag_rate": {
-        "dividend_yield": 0.5130434782608696,
-        "low_volatility": 0.5408695652173913,
-        "margin_of_safety": 0.39045553145336226,
-        "momentum": 0.4365217391304348,
-        "quality": 0.5943600867678959
+        "dividend_yield": 0.5103448275862069,
+        "low_volatility": 0.5396551724137931,
+        "margin_of_safety": 0.3969957081545064,
+        "momentum": 0.4396551724137931,
+        "quality": 0.5965665236051502
       },
       "rows": [
         {
@@ -24351,159 +24500,235 @@
           "start": "2026-06-01",
           "ticker": "DTK",
           "why": "ranked 5 of 16"
+        },
+        {
+          "class": "caught",
+          "end": "2027-01-01",
+          "rank": 2,
+          "ranked": 16,
+          "return": 0.2793103448275862,
+          "signals": [
+            "margin_of_safety",
+            "quality",
+            "momentum",
+            "low_volatility"
+          ],
+          "start": "2026-07-01",
+          "ticker": "DTK",
+          "why": "ranked 2 of 16"
+        },
+        {
+          "class": "signal miss",
+          "end": "2027-01-01",
+          "rank": 11,
+          "ranked": 16,
+          "return": 0.21902017291066267,
+          "signals": [
+            "margin_of_safety",
+            "momentum"
+          ],
+          "start": "2026-07-01",
+          "ticker": "KPLC",
+          "why": "ranked outside the top 5 on available signals"
+        },
+        {
+          "class": "caught",
+          "end": "2027-01-01",
+          "rank": 5,
+          "ranked": 16,
+          "return": 0.2151515151515151,
+          "signals": [
+            "margin_of_safety",
+            "quality",
+            "momentum",
+            "low_volatility"
+          ],
+          "start": "2026-07-01",
+          "ticker": "EQTY",
+          "why": "ranked 5 of 16"
+        },
+        {
+          "class": "signal miss",
+          "end": "2027-01-01",
+          "rank": 10,
+          "ranked": 16,
+          "return": 0.1885714285714284,
+          "signals": [
+            "margin_of_safety",
+            "quality"
+          ],
+          "start": "2026-07-01",
+          "ticker": "KCB",
+          "why": "ranked outside the top 5 on available signals"
+        },
+        {
+          "class": "caught",
+          "end": "2027-01-01",
+          "rank": 1,
+          "ranked": 16,
+          "return": 0.13411078717201175,
+          "signals": [
+            "margin_of_safety",
+            "quality",
+            "momentum",
+            "dividend_yield"
+          ],
+          "start": "2026-07-01",
+          "ticker": "COOP",
+          "why": "ranked 1 of 16"
         }
       ],
-      "winners": 575
+      "winners": 580
     }
   },
-  "data_end": "2026-12-25",
-  "generated": "2026-12-25",
+  "data_end": "2027-01-01",
+  "generated": "2027-01-01",
   "ic": {
     "composite": {
       "1": {
-        "ic": 0.1223148977496077,
-        "n": 116,
-        "positive": 0.6379310344827587
+        "ic": 0.12036449389754973,
+        "n": 117,
+        "positive": 0.6324786324786325
       },
       "12": {
-        "ic": 0.21364837776602483,
-        "n": 105,
-        "positive": 0.7238095238095238
+        "ic": 0.21107788807566832,
+        "n": 106,
+        "positive": 0.7169811320754716
       },
       "3": {
-        "ic": 0.18048081089876755,
-        "n": 114,
-        "positive": 0.6578947368421053
+        "ic": 0.1777349419548908,
+        "n": 115,
+        "positive": 0.6521739130434783
       },
       "6": {
-        "ic": 0.17899246134540253,
-        "n": 111,
-        "positive": 0.6576576576576577
+        "ic": 0.1773417933607009,
+        "n": 112,
+        "positive": 0.6517857142857143
       },
       "source": "reconstructed ledger"
     },
     "dividend_yield": {
       "1": {
-        "ic": 0.06844699774173607,
-        "n": 120,
-        "positive": 0.6083333333333333
+        "ic": 0.06741948244683596,
+        "n": 121,
+        "positive": 0.6033057851239669
       },
       "12": {
-        "ic": 0.21552897454489384,
-        "n": 109,
-        "positive": 0.6972477064220184
+        "ic": 0.21455892504368357,
+        "n": 110,
+        "positive": 0.7
       },
       "3": {
-        "ic": 0.12066452101132318,
-        "n": 118,
-        "positive": 0.6271186440677966
+        "ic": 0.12135592147736741,
+        "n": 119,
+        "positive": 0.6302521008403361
       },
       "6": {
-        "ic": 0.15254082818467962,
-        "n": 115,
-        "positive": 0.6956521739130435
+        "ic": 0.14833535451371638,
+        "n": 116,
+        "positive": 0.6896551724137931
       },
       "source": "prices"
     },
     "low_volatility": {
       "1": {
-        "ic": 0.026016024253267347,
-        "n": 114,
-        "positive": 0.5350877192982456
+        "ic": 0.027682381075617452,
+        "n": 115,
+        "positive": 0.5391304347826087
       },
       "12": {
-        "ic": 0.011050828098229585,
-        "n": 103,
-        "positive": 0.5533980582524272
+        "ic": 0.015186651583710409,
+        "n": 104,
+        "positive": 0.5576923076923077
       },
       "3": {
-        "ic": 0.03217081873258159,
-        "n": 112,
-        "positive": 0.5178571428571429
+        "ic": 0.034462904147233395,
+        "n": 113,
+        "positive": 0.5221238938053098
       },
       "6": {
-        "ic": 0.03224500809498111,
-        "n": 109,
-        "positive": 0.5504587155963303
+        "ic": 0.030534759358288772,
+        "n": 110,
+        "positive": 0.5454545454545454
       },
       "source": "prices"
     },
     "margin_of_safety": {
       "1": {
-        "ic": 0.04522955482761135,
-        "n": 116,
-        "positive": 0.5172413793103449
+        "ic": 0.04924217301158853,
+        "n": 117,
+        "positive": 0.5213675213675214
       },
       "12": {
-        "ic": 0.06433841601908828,
-        "n": 105,
-        "positive": 0.5523809523809524
+        "ic": 0.07091790931968511,
+        "n": 106,
+        "positive": 0.5566037735849056
       },
       "3": {
-        "ic": 0.06804098893882177,
-        "n": 114,
-        "positive": 0.543859649122807
+        "ic": 0.07062068366416192,
+        "n": 115,
+        "positive": 0.5478260869565217
       },
       "6": {
-        "ic": 0.06863371569253922,
-        "n": 111,
-        "positive": 0.5585585585585585
+        "ic": 0.07366692306293146,
+        "n": 112,
+        "positive": 0.5625
       },
       "source": "reconstructed ledger"
     },
     "momentum": {
       "1": {
-        "ic": 0.07357502709203542,
-        "n": 108,
-        "positive": 0.6018518518518519
+        "ic": 0.07187466256933461,
+        "n": 109,
+        "positive": 0.5963302752293578
       },
       "12": {
-        "ic": 0.17546998180715584,
-        "n": 97,
-        "positive": 0.7731958762886598
+        "ic": 0.17334933973589436,
+        "n": 98,
+        "positive": 0.7653061224489796
       },
       "3": {
-        "ic": 0.10361506885068222,
-        "n": 106,
-        "positive": 0.6226415094339622
+        "ic": 0.09992542829517832,
+        "n": 107,
+        "positive": 0.616822429906542
       },
       "6": {
-        "ic": 0.12087378640776698,
-        "n": 103,
-        "positive": 0.6504854368932039
+        "ic": 0.12197398190045249,
+        "n": 104,
+        "positive": 0.6538461538461539
       },
       "source": "prices"
     },
     "quality": {
       "1": {
-        "ic": 0.08693480804958652,
-        "n": 109,
-        "positive": 0.5779816513761468
+        "ic": 0.08788409354480818,
+        "n": 110,
+        "positive": 0.5818181818181818
       },
       "12": {
-        "ic": 0.15040506517967897,
-        "n": 98,
-        "positive": 0.6836734693877551
+        "ic": 0.14487822091685942,
+        "n": 99,
+        "positive": 0.6767676767676768
       },
       "3": {
-        "ic": 0.08888487838850384,
-        "n": 107,
-        "positive": 0.6448598130841121
+        "ic": 0.08747067991844666,
+        "n": 108,
+        "positive": 0.6388888888888888
       },
       "6": {
-        "ic": 0.1180149002422505,
-        "n": 104,
-        "positive": 0.6538461538461539
+        "ic": 0.1183921928200627,
+        "n": 105,
+        "positive": 0.6571428571428571
       },
       "source": "reconstructed ledger"
     }
   },
   "live": {
     "1": {
-      "above_bull": 0.1875,
-      "below_bear": 0.66875,
-      "calibration": 0.14375,
-      "calibration_n": 160,
+      "above_bull": 0.26339285714285715,
+      "below_bear": 0.5848214285714286,
+      "calibration": 0.15178571428571427,
+      "calibration_n": 224,
       "detail": [
         {
           "end": "2026-12-11",
@@ -24674,15 +24899,83 @@
           ],
           "top_return": -0.03650498855202611,
           "universe": -0.015318512368624332
+        },
+        {
+          "end": "2026-12-26",
+          "excess": -0.006915213677784186,
+          "hit_rate": 0.6,
+          "ic": -0.047058823529411764,
+          "nasi": 0.0,
+          "start": "2026-11-26",
+          "top": [
+            "IMH",
+            "KEGN",
+            "EQTY",
+            "KPLC",
+            "COOP"
+          ],
+          "top_return": -0.01791340680664342,
+          "universe": -0.010998193128859232
+        },
+        {
+          "end": "2026-12-27",
+          "excess": -0.005102044460013017,
+          "hit_rate": 0.6,
+          "ic": -0.18823529411764706,
+          "nasi": 0.0,
+          "start": "2026-11-27",
+          "top": [
+            "IMH",
+            "EQTY",
+            "KEGN",
+            "KPLC",
+            "KCB"
+          ],
+          "top_return": -0.007851645297424058,
+          "universe": -0.002749600837411041
+        },
+        {
+          "end": "2026-12-28",
+          "excess": -0.0048847472731826935,
+          "hit_rate": 0.6,
+          "ic": -0.14411764705882352,
+          "nasi": 0.0,
+          "start": "2026-11-28",
+          "top": [
+            "IMH",
+            "EQTY",
+            "KPLC",
+            "KEGN",
+            "KCB"
+          ],
+          "top_return": -0.006488708379108199,
+          "universe": -0.0016039611059255054
+        },
+        {
+          "end": "2027-01-01",
+          "excess": 0.004967332034867513,
+          "hit_rate": 0.6,
+          "ic": -0.10588235294117647,
+          "nasi": 0.0,
+          "start": "2026-12-01",
+          "top": [
+            "KPLC",
+            "IMH",
+            "EQTY",
+            "KEGN",
+            "KCB"
+          ],
+          "top_return": 0.015766799155642674,
+          "universe": 0.01079946712077516
         }
       ],
-      "excess": -0.007769219711032957,
-      "hit_rate": 0.36,
-      "ic": -0.34917350452162565,
+      "excess": -0.006401919320460139,
+      "hit_rate": 0.42857142857142855,
+      "ic": -0.28407351163309397,
       "nasi": 0.0,
-      "top_return": -0.044216544795887554,
-      "universe": -0.0364473250848546,
-      "windows": 10
+      "top_return": -0.03276088637760061,
+      "universe": -0.02635896705714047,
+      "windows": 14
     },
     "12": {
       "above_bull": null,
@@ -24727,16 +25020,16 @@
       "windows": 0
     }
   },
-  "live_dates": 26,
+  "live_dates": 30,
   "live_first": "2026-11-11",
-  "recon_dates": 118,
+  "recon_dates": 119,
   "recon_first": "2017-03-01",
   "reconstructed": {
     "1": {
-      "above_bull": 0.4959677419354839,
-      "below_bear": 0.37701612903225806,
-      "calibration": 0.12701612903225806,
-      "calibration_n": 1488,
+      "above_bull": 0.49601063829787234,
+      "below_bear": 0.37566489361702127,
+      "calibration": 0.1283244680851064,
+      "calibration_n": 1504,
       "detail": [
         {
           "end": "2017-04-01",
@@ -26713,21 +27006,38 @@
           ],
           "top_return": -0.014690263348571797,
           "universe": -0.00922814645853326
+        },
+        {
+          "end": "2027-01-01",
+          "excess": 0.004967332034867513,
+          "hit_rate": 0.6,
+          "ic": -0.10588235294117647,
+          "nasi": 0.0,
+          "start": "2026-12-01",
+          "top": [
+            "KPLC",
+            "IMH",
+            "EQTY",
+            "KEGN",
+            "KCB"
+          ],
+          "top_return": 0.015766799155642674,
+          "universe": 0.01079946712077516
         }
       ],
-      "excess": 0.0019188083243281782,
-      "hit_rate": 0.5142450142450142,
-      "ic": 0.1223148977496077,
-      "nasi": 0.007064437346572349,
-      "top_return": 0.01770462175733431,
-      "universe": 0.015785813433006134,
-      "windows": 117
+      "excess": 0.001944643271027664,
+      "hit_rate": 0.5149717514124293,
+      "ic": 0.12036449389754973,
+      "nasi": 0.0070045692334658035,
+      "top_return": 0.017688199531896247,
+      "universe": 0.015743556260868583,
+      "windows": 118
     },
     "12": {
-      "above_bull": 0.5739329268292683,
-      "below_bear": 0.15625,
-      "calibration": 0.2698170731707317,
-      "calibration_n": 1312,
+      "above_bull": 0.5783132530120482,
+      "below_bear": 0.15436746987951808,
+      "calibration": 0.26731927710843373,
+      "calibration_n": 1328,
       "detail": [
         {
           "end": "2018-03-01",
@@ -28517,21 +28827,38 @@
           ],
           "top_return": 0.3466078328969271,
           "universe": 0.44453446686858894
+        },
+        {
+          "end": "2027-01-01",
+          "excess": 0.03790859239699779,
+          "hit_rate": 0.6,
+          "ic": -0.058823529411764705,
+          "nasi": 0.27644978025511824,
+          "start": "2026-01-01",
+          "top": [
+            "KEGN",
+            "KPLC",
+            "SCBK",
+            "SBIC",
+            "DTK"
+          ],
+          "top_return": 0.42443168237551054,
+          "universe": 0.38652308997851276
         }
       ],
-      "excess": 0.048801083070967484,
-      "hit_rate": 0.5951257861635221,
-      "ic": 0.21364837776602483,
-      "nasi": 0.07393710194839509,
-      "top_return": 0.25385496064155944,
-      "universe": 0.20505387757059199,
-      "windows": 106
+      "excess": 0.04869928409270608,
+      "hit_rate": 0.5951713395638629,
+      "ic": 0.21107788807566832,
+      "nasi": 0.07582974380172895,
+      "top_return": 0.2554491356110356,
+      "universe": 0.20674985151832956,
+      "windows": 107
     },
     "3": {
-      "above_bull": 0.5281593406593407,
-      "below_bear": 0.2864010989010989,
-      "calibration": 0.18543956043956045,
-      "calibration_n": 1456,
+      "above_bull": 0.5251358695652174,
+      "below_bear": 0.28804347826086957,
+      "calibration": 0.18682065217391305,
+      "calibration_n": 1472,
       "detail": [
         {
           "end": "2017-06-01",
@@ -30474,21 +30801,38 @@
           ],
           "top_return": -0.027590224824576404,
           "universe": -0.05921161547984988
+        },
+        {
+          "end": "2027-01-01",
+          "excess": 0.012520464569279542,
+          "hit_rate": 0.4,
+          "ic": -0.13529411764705881,
+          "nasi": -0.03029315960912049,
+          "start": "2026-10-01",
+          "top": [
+            "KCB",
+            "EQTY",
+            "COOP",
+            "IMH",
+            "ABSA"
+          ],
+          "top_return": -0.031858966116350064,
+          "universe": -0.044379430685629606
         }
       ],
-      "excess": 0.015102650814517801,
-      "hit_rate": 0.5142028985507247,
-      "ic": 0.18048081089876755,
-      "nasi": 0.02169260104579926,
-      "top_return": 0.06351901941037624,
-      "universe": 0.04841636859585844,
-      "windows": 115
+      "excess": 0.015080390588265748,
+      "hit_rate": 0.5132183908045976,
+      "ic": 0.1777349419548908,
+      "nasi": 0.021244447936705126,
+      "top_return": 0.06269679539721482,
+      "universe": 0.04761640480894906,
+      "windows": 116
     },
     "6": {
-      "above_bull": 0.5646306818181818,
-      "below_bear": 0.2059659090909091,
-      "calibration": 0.2294034090909091,
-      "calibration_n": 1408,
+      "above_bull": 0.5660112359550562,
+      "below_bear": 0.2050561797752809,
+      "calibration": 0.22893258426966293,
+      "calibration_n": 1424,
       "detail": [
         {
           "end": "2017-09-01",
@@ -32380,15 +32724,32 @@
           ],
           "top_return": 0.10427147236313697,
           "universe": 0.16573529086193586
+        },
+        {
+          "end": "2027-01-01",
+          "excess": 0.032276419096524026,
+          "hit_rate": 0.6,
+          "ic": -0.0058823529411764705,
+          "nasi": 0.06250278831139866,
+          "start": "2026-07-01",
+          "top": [
+            "COOP",
+            "DTK",
+            "BAT",
+            "TOTL",
+            "EQTY"
+          ],
+          "top_return": 0.10658800426499637,
+          "universe": 0.07431158516847235
         }
       ],
-      "excess": 0.028304842451525335,
-      "hit_rate": 0.5547619047619048,
-      "ic": 0.17899246134540253,
-      "nasi": 0.0408949138658248,
-      "top_return": 0.12647781874580402,
-      "universe": 0.09817297629427868,
-      "windows": 112
+      "excess": 0.028339989147498773,
+      "hit_rate": 0.5551622418879056,
+      "ic": 0.1773417933607009,
+      "nasi": 0.04108613399366174,
+      "top_return": 0.12630180268845173,
+      "universe": 0.09796181354095296,
+      "windows": 113
     }
   }
 }
