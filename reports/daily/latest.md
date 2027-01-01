@@ -1,4 +1,4 @@
-# NSE daily brief: 2027-01-01
+# NSE daily brief: 2027-01-02
 
 > **Not financial advice.** This report is generated automatically from public data and fixed rules. It is not financial advice, an offer, or a recommendation to buy or sell any security. Figures can be wrong or stale. Verify everything against company filings and consult a licensed adviser before investing.
 
@@ -28,7 +28,7 @@ Strict-rule flags require current critical evidence. A rule-based Buy with incom
 
 ## What changed
 
-Compared with the brief for 2026-12-31.
+Compared with the brief for 2027-01-01.
 
 No rank, tier, threshold, announcement or price changes worth flagging.
 
@@ -36,7 +36,7 @@ No rank, tier, threshold, announcement or price changes worth flagging.
 
 A stock is marked **Strict checks passed** only when all four stricter checks pass: at least 3 valuation models agree on 15% or more upside (Valuation), the quality gate passes with a score of 0.67 or more (Quality), the liquidity, freshness and history screen passes (Screen), and the base return beats the 12.64% hurdle (Return). Risk level is rated separately from seven factors and never changes the valuation or return thresholds. These flags also require current critical live evidence. Agreement of methods is not a probability of profit.
 
-No stock qualifies on 2027-01-01. The closest candidates and the gates they miss:
+No stock qualifies on 2027-01-02. The closest candidates and the gates they miss:
 
 | Ticker | Tier | Gates passed | Missing | Risk |
 |---|---|---|---|---|
