@@ -1,4 +1,4 @@
-# NSE daily brief: 2026-12-31
+# NSE daily brief: 2027-01-01
 
 > **Not financial advice.** This report is generated automatically from public data and fixed rules. It is not financial advice, an offer, or a recommendation to buy or sell any security. Figures can be wrong or stale. Verify everything against company filings and consult a licensed adviser before investing.
 
@@ -6,7 +6,7 @@
 
 ## Data health
 
-**Degraded**. Expected closing session: 2026-12-31. Verified prices: 16/16. Announcements: current (last successful check 2026-12-31). Macro rates: stale (curated assumptions 2026-11-26; T-bill results 2026-12-03).
+**Degraded**. Expected closing session: 2027-01-01. Verified prices: 16/16. Announcements: current (last successful check 2027-01-01). Macro rates: stale (curated assumptions 2026-11-26; T-bill results 2026-12-03).
 
 Weekdays only; a delayed session can mean a public holiday or source lag.
 
@@ -28,19 +28,15 @@ Strict-rule flags require current critical evidence. A rule-based Buy with incom
 
 ## What changed
 
-Compared with the brief for 2026-12-30.
+Compared with the brief for 2026-12-31.
 
-- Rank: KPLC moved from #5 to #3.
-- Rank: IMH moved from #6 to #4.
-- Rank: KCB moved from #3 to #5.
-- Rank: COOP moved from #4 to #6.
-- Rank: CARB moved from #7 to #9.
+No rank, tier, threshold, announcement or price changes worth flagging.
 
 ## Strict checks (separate from Buy)
 
 A stock is marked **Strict checks passed** only when all four stricter checks pass: at least 3 valuation models agree on 15% or more upside (Valuation), the quality gate passes with a score of 0.67 or more (Quality), the liquidity, freshness and history screen passes (Screen), and the base return beats the 12.64% hurdle (Return). Risk level is rated separately from seven factors and never changes the valuation or return thresholds. These flags also require current critical live evidence. Agreement of methods is not a probability of profit.
 
-No stock qualifies on 2026-12-31. The closest candidates and the gates they miss:
+No stock qualifies on 2027-01-01. The closest candidates and the gates they miss:
 
 | Ticker | Tier | Gates passed | Missing | Risk |
 |---|---|---|---|---|
@@ -54,18 +50,18 @@ Each factor is rated Low, Moderate or High from fixed thresholds in `data/settin
 
 | Ticker | Risk | Volatility | Beta | Liquidity | Downside | Valuation spread | Balance sheet | Events |
 |---|---|---|---|---|---|---|---|---|
-| NCBA | Moderate | Low (19%) | Moderate (0.81) | Moderate (KES 15.9M) | Moderate (-0.8%) | Moderate (1.6x) | Moderate (NPL 10.5%) | Low (none) |
-| EQTY | High | Moderate (31%) | Moderate (1.06) | Low (KES 123.5M) | High (-14.6%) | High (2.9x) | Low (NPL 9.5%) | Low (none) |
-| BAT | Low | Low (24%) | Low (0.59) | Moderate (KES 6.5M) | Moderate (-7.1%) | Low (1.4x) | Low (Z'' 7.09) | Low (none) |
-| KPLC | High (incomplete) | Moderate (35%) | High (1.71) | Moderate (KES 15.0M) | unclear | High (5.9x) | n/a | Low (none) |
-| IMH | High | Moderate (31%) | Moderate (1.13) | Moderate (KES 17.3M) | High (-19.9%) | High (2.9x) | Low (NPL 9.0%) | Low (none) |
-| KCB | High (incomplete) | Moderate (28%) | High (1.32) | Low (KES 59.5M) | unclear | High (5.0x) | Moderate (NPL 15.1%) | Low (none) |
+| NCBA | Moderate | Low (19%) | Moderate (0.81) | Moderate (KES 15.5M) | Moderate (-0.8%) | Moderate (1.6x) | Moderate (NPL 10.5%) | Low (none) |
+| EQTY | High | Moderate (31%) | Moderate (1.06) | Low (KES 121.2M) | High (-14.6%) | High (2.9x) | Low (NPL 9.5%) | Low (none) |
+| BAT | Low | Low (24%) | Low (0.59) | Moderate (KES 6.7M) | Moderate (-7.1%) | Low (1.4x) | Low (Z'' 7.09) | Low (none) |
+| KPLC | High (incomplete) | Moderate (35%) | High (1.71) | Moderate (KES 14.9M) | unclear | High (5.9x) | n/a | Low (none) |
+| IMH | High | Moderate (31%) | Moderate (1.13) | Moderate (KES 17.0M) | High (-19.9%) | High (2.9x) | Low (NPL 9.0%) | Low (none) |
+| COOP | Moderate | Moderate (29%) | Moderate (1.01) | Low (KES 24.1M) | High (-10.4%) | Moderate (1.6x) | Moderate (NPL 13.9%) | Low (none) |
 
 ## Candidates for review
 
 Buy candidates first, then Watch. Avoid stocks remain in the full research ranking. The score rank is not a buy signal.
 
-- NCBA (Watch): 3.1% upside to base fair value KES 92.52; base return 14.4% a year beats the 12.64% hurdle. Insufficient valuation cushion. Moderate risk (beta 0.81; turnover KES 15.9M a day).
+- NCBA (Watch): 3.1% upside to base fair value KES 92.52; base return 14.4% a year beats the 12.64% hurdle. Insufficient valuation cushion. Moderate risk (beta 0.81; turnover KES 15.5M a day).
 - **Verdict: Watch. Insufficient valuation cushion.**
 - **Why:** The middle case is 14.4% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock. 0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.
 - **What would change it:** With every estimate held fixed, the valuation cushion rule passes at KES 80.44 or lower. This is a conditional rule threshold, not a price target or a Buy instruction. Peer prices, bond yields and new filings can move the estimates. All other entry and evidence checks still apply.
@@ -79,28 +75,28 @@ Each cell is the signal's contribution to the composite (weight x z-score), with
 
 | Rank | Ticker | Tier | Composite | Dividend yield | Margin of safety | Momentum | Quality |
 |---|---|---|---|---|---|---|---|
-| 16 | NCBA | Watch | -0.47 | +0.29 (9.3%) | +0.09 (3.1%) | -0.39 (4.6%) | -0.47 (0.55) |
+| 15 | NCBA | Watch | -0.49 | +0.29 (9.3%) | +0.09 (3.1%) | -0.41 (3.1%) | -0.47 (0.55) |
 
 ## Full ranking
 
 | Rank | Ticker | Tier | Composite | Price | MoS | Bear / base / bull a year | Div. yield | Volatility | Risk | Binding constraint |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | EQTY | Avoid | +0.49 | KES 100.25 | -0.8% | -14.6% / 11.0% / 24.9% | 5.7% | 31.0% | High | Avoid: only 1 of 5 valuation models show 15% or more upside, needs 3; base return 11.0% does not beat the 12.64% hurdle. |
-| 2 | BAT | Avoid | +0.47 | KES 497.50 | -33.6% | -7.1% / -0.6% / 5.6% | 14.1% | 23.6% | Low | Avoid: only 0 of 2 valuation models show 15% or more upside, needs 2; base return -0.6% does not beat the 12.64% hurdle. |
-| 3 | KPLC | Avoid | +0.33 | KES 21.15 | unclear | unclear | 1.4% | 34.8% | High (incomplete) | Avoid: valuation models disagree (high is 5.9x the low, limit 3.0x); only 1 of 2 valuation models show 15% or more upside, needs 2. |
+| 1 | EQTY | Avoid | +0.51 | KES 100.25 | -0.8% | -14.6% / 11.0% / 24.9% | 5.7% | 31.0% | High | Avoid: only 1 of 5 valuation models show 15% or more upside, needs 3; base return 11.0% does not beat the 12.64% hurdle. |
+| 2 | BAT | Avoid | +0.49 | KES 497.50 | -33.6% | -7.1% / -0.6% / 5.6% | 14.1% | 23.6% | Low | Avoid: only 0 of 2 valuation models show 15% or more upside, needs 2; base return -0.6% does not beat the 12.64% hurdle. |
+| 3 | KPLC | Avoid | +0.36 | KES 21.15 | unclear | unclear | 1.4% | 34.8% | High (incomplete) | Avoid: valuation models disagree (high is 5.9x the low, limit 3.0x); only 1 of 2 valuation models show 15% or more upside, needs 2. |
 | 4 | IMH | Avoid | +0.32 | KES 75.75 | -40.0% | -19.9% / -6.2% / 16.7% | 3.0% | 30.7% | High | Avoid: only 0 of 5 valuation models show 15% or more upside, needs 3; base return -6.2% does not beat the 12.64% hurdle. |
-| 5 | KCB | Avoid | +0.30 | KES 90.75 | unclear | unclear | 5.5% | 28.4% | High (incomplete) | Avoid: valuation models disagree (high is 5.0x the low, limit 3.0x); only 2 of 5 valuation models show 15% or more upside, needs 3. |
-| 6 | COOP | Avoid | +0.27 | KES 38.90 | -28.9% | -10.4% / 0.4% / 8.7% | 3.9% | 29.4% | Moderate | Avoid: only 0 of 5 valuation models show 15% or more upside, needs 3; base return 0.4% does not beat the 12.64% hurdle. |
-| 7 | ABSA | Avoid | +0.15 | KES 30.55 | -27.8% | -9.8% / 1.1% / 11.2% | 7.7% | 33.0% | Moderate | Avoid: only 0 of 5 valuation models show 15% or more upside, needs 3; base return 1.1% does not beat the 12.64% hurdle. |
+| 5 | COOP | Avoid | +0.27 | KES 38.90 | -28.9% | -10.4% / 0.4% / 8.7% | 3.9% | 29.4% | Moderate | Avoid: only 0 of 5 valuation models show 15% or more upside, needs 3; base return 0.4% does not beat the 12.64% hurdle. |
+| 6 | KCB | Avoid | +0.26 | KES 90.75 | unclear | unclear | 5.5% | 28.4% | High (incomplete) | Avoid: valuation models disagree (high is 5.0x the low, limit 3.0x); only 2 of 5 valuation models show 15% or more upside, needs 3. |
+| 7 | ABSA | Avoid | +0.25 | KES 30.55 | -27.8% | -9.8% / 1.1% / 11.2% | 7.7% | 33.0% | Moderate | Avoid: only 0 of 5 valuation models show 15% or more upside, needs 3; base return 1.1% does not beat the 12.64% hurdle. |
 | 8 | DTK | Avoid | +0.02 | KES 185.50 | unclear | unclear | 4.9% | 29.4% | High (incomplete) | Avoid: valuation models disagree (high is 6.2x the low, limit 3.0x); only 2 of 5 valuation models show 15% or more upside, needs 3 (+1 more). |
-| 9 | CARB | Avoid | +0.01 | KES 33.95 | -47.3% | -13.2% / -9.2% / -5.2% | 5.9% | 39.2% | High | Avoid: only 0 of 2 valuation models show 15% or more upside, needs 2; base return -9.2% does not beat the 12.64% hurdle. |
+| 9 | CARB | Avoid | -0.07 | KES 33.95 | -47.3% | -13.2% / -9.2% / -5.2% | 5.9% | 39.2% | High | Avoid: only 0 of 2 valuation models show 15% or more upside, needs 2; base return -9.2% does not beat the 12.64% hurdle. |
 | 10 | SBIC | Avoid | -0.16 | KES 272.00 | -26.6% | -2.4% / 2.7% / 10.9% | 7.4% | 26.9% | Moderate | Avoid: quality gate failed (Piotroski 2/5 below gate); only 0 of 5 valuation models show 15% or more upside, needs 3 (+1 more). |
-| 11 | TOTL | Avoid | -0.22 | KES 44.90 | -59.6% | -21.8% / -20.0% / -18.2% | 7.7% | 24.5% | High (incomplete) | Avoid: illiquid (avg turnover KES 402,929); only 0 of 2 valuation models show 15% or more upside, needs 2 (+1 more). |
+| 11 | TOTL | Avoid | -0.25 | KES 44.90 | -59.6% | -21.8% / -20.0% / -18.2% | 7.7% | 24.5% | High (incomplete) | Avoid: illiquid (avg turnover KES 396,239); only 0 of 2 valuation models show 15% or more upside, needs 2 (+1 more). |
 | 12 | SCOM | Avoid | -0.31 | KES 33.50 | -62.3% | -26.7% / -18.7% / -11.5% | 6.0% | 24.7% | Moderate | Avoid: only 0 of 2 valuation models show 15% or more upside, needs 2; base return -18.7% does not beat the 12.64% hurdle. |
-| 13 | KEGN | Avoid | -0.36 | KES 9.50 | -44.9% | -19.6% / -10.3% / -2.0% | 7.9% | 27.4% | High | Avoid: only 0 of 2 valuation models show 15% or more upside, needs 2; base return -10.3% does not beat the 12.64% hurdle. |
-| 14 | SCBK | Avoid | -0.37 | KES 343.25 | -39.1% | -14.0% / -6.9% / -3.9% | 9.2% | 18.9% | Moderate | Avoid: only 0 of 5 valuation models show 15% or more upside, needs 3; base return -6.9% does not beat the 12.64% hurdle. |
-| 15 | EABL | Avoid | -0.45 | KES 272.25 | -65.9% | -29.3% / -22.0% / -15.4% | 4.7% | 22.2% | Moderate | Avoid: only 0 of 2 valuation models show 15% or more upside, needs 2; base return -22.0% does not beat the 12.64% hurdle. |
-| 16 | NCBA | Watch | -0.47 | KES 89.75 | 3.1% | -0.8% / 14.4% / 19.8% | 9.3% | 19.0% | Moderate | Not a Buy: only 0 of 5 valuation models show 15% or more upside, needs 3. |
+| 13 | KEGN | Avoid | -0.35 | KES 9.50 | -44.9% | -19.6% / -10.3% / -2.0% | 7.9% | 27.4% | High | Avoid: only 0 of 2 valuation models show 15% or more upside, needs 2; base return -10.3% does not beat the 12.64% hurdle. |
+| 14 | SCBK | Avoid | -0.35 | KES 343.25 | -39.1% | -14.0% / -6.9% / -3.9% | 9.2% | 18.9% | Moderate | Avoid: only 0 of 5 valuation models show 15% or more upside, needs 3; base return -6.9% does not beat the 12.64% hurdle. |
+| 15 | NCBA | Watch | -0.49 | KES 89.75 | 3.1% | -0.8% / 14.4% / 19.8% | 9.3% | 19.0% | Moderate | Not a Buy: only 0 of 5 valuation models show 15% or more upside, needs 3. |
+| 16 | EABL | Avoid | -0.50 | KES 272.25 | -65.9% | -29.3% / -22.0% / -15.4% | 4.7% | 22.2% | Moderate | Avoid: only 0 of 2 valuation models show 15% or more upside, needs 2; base return -22.0% does not beat the 12.64% hurdle. |
 
 ## How to read this
 

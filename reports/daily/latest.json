@@ -1,37 +1,37 @@
 {
   "alerts": [],
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "changes": {
     "announcements": 0,
     "crossings": 0,
     "moves": 0,
-    "prev_date": "2026-12-30",
+    "prev_date": "2026-12-31",
     "tiers": 0,
     "top_in": [],
     "top_out": [],
     "verdict_details": []
   },
-  "code_sha": "b3a0d9f230de",
+  "code_sha": "c1d0aaff3dce",
   "counts": {
     "Avoid": 15,
     "Buy": 0,
     "Watch": 1
   },
-  "generated": "2026-12-31T20:29:48+00:00",
+  "generated": "2027-01-01T20:49:07+00:00",
   "health": {
     "announcements": {
       "fetch": {
         "error": null,
-        "last_attempt": "2026-12-31T23:29:48+03:00",
-        "last_success": "2026-12-31T23:29:48+03:00",
+        "last_attempt": "2027-01-01T23:49:06+03:00",
+        "last_success": "2027-01-01T23:49:06+03:00",
         "successful": true
       },
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "Current"
     },
-    "checked_at": "2026-12-31T23:29:48+03:00",
+    "checked_at": "2027-01-01T23:49:06+03:00",
     "critical_ok": false,
-    "expected_session": "2026-12-31",
+    "expected_session": "2027-01-01",
     "issues": [
       "Macro rates: stale"
     ],
@@ -43,14 +43,14 @@
       "tbill_as_of": "2026-12-03",
       "tbill_status": "Stale"
     },
-    "next_update_due": "2027-01-01T17:00:00+03:00",
+    "next_update_due": "2027-01-04T17:00:00+03:00",
     "prices": {
       "current": 16,
       "fetch": {
         "consecutive_failures": 0,
         "errors": [],
-        "last_attempt": "2026-12-31T23:29:44+03:00",
-        "last_success": "2026-12-31T23:29:44+03:00",
+        "last_attempt": "2027-01-01T23:49:02+03:00",
+        "last_success": "2027-01-01T23:49:02+03:00",
         "source": "nse",
         "successful": true
       },
@@ -65,7 +65,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -75,7 +75,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -85,7 +85,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2026",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -95,7 +95,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -105,7 +105,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -115,7 +115,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2026",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -125,7 +125,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -135,7 +135,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -145,7 +145,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -155,7 +155,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2026",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -165,7 +165,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2026",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -175,7 +175,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -185,7 +185,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -195,7 +195,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2025",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -205,7 +205,7 @@
         "fundamentals_status": "Current",
         "pending_results": [],
         "period": "FY2026",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -225,7 +225,7 @@
           }
         ],
         "period": "FY2025",
-        "price_date": "2026-12-31",
+        "price_date": "2027-01-01",
         "status": "Current",
         "suspended": false,
         "suspension_known": true,
@@ -236,24 +236,24 @@
   "high_confidence": [],
   "hurdle": 0.12636485,
   "ledger": {
-    "code_sha": "b3a0d9f230de",
-    "date": "2026-12-31",
+    "code_sha": "c1d0aaff3dce",
+    "date": "2027-01-01",
     "differences": [],
-    "path": "data/rankings/live/2026-12.csv",
+    "path": "data/rankings/live/2027-01.csv",
     "rows": 16,
-    "sha256": "8ea7f2920c4e29790a525095ee3ca251997072b5857c7ce6ccae370f7bbc5819"
+    "sha256": "61e9b3a1cd7312c5dcb36ace27eaf9482577fc8385ed258e5a78986ef1c9838e"
   },
   "macro": {
     "_source_status": {
       "cbk": {
         "error": "CBK results links are missing",
-        "last_attempt": "2026-12-31T23:29:44+03:00",
+        "last_attempt": "2027-01-01T23:49:02+03:00",
         "last_success": "2026-12-03T18:49:12+03:00",
         "successful": false
       },
       "knbs": {
         "error": "HTTPSConnectionPool(host='www.knbs.or.ke', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))",
-        "last_attempt": "2026-12-31T23:29:46+03:00",
+        "last_attempt": "2027-01-01T23:49:04+03:00",
         "last_success": "2026-11-12T23:59:55+03:00",
         "successful": false
       }
@@ -350,7 +350,7 @@
         "roe FY2022-FY2021 printed; FY2020, FY2019 and FY2018 computed as net_income / closing total_equity",
         "cost_to_income computed as operating expenses excluding impairment / operating income in every year"
       ],
-      "composite": -0.4715103429941368,
+      "composite": -0.4902079500002727,
       "conviction": {
         "failed": [
           "Valuation",
@@ -494,7 +494,7 @@
       "name": "NCBA Group",
       "notices": [],
       "price": 89.75,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": 0.14390591505467337,
         "bear": -0.008331555559692954,
@@ -509,7 +509,7 @@
         },
         "years": 3
       },
-      "rank": 16,
+      "rank": 15,
       "risk": {
         "factors": [
           {
@@ -523,7 +523,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 15.9M a day",
+            "detail": "turnover KES 15.5M a day",
             "level": "Moderate",
             "name": "Liquidity"
           },
@@ -551,13 +551,13 @@
         "label": "Moderate",
         "level": "Moderate",
         "missing": [],
-        "summary": "Moderate risk: beta 0.81; turnover KES 15.9M a day; bear case -0.8% a year (+2 more)."
+        "summary": "Moderate risk: beta 0.81; turnover KES 15.5M a day; bear case -0.8% a year (+2 more)."
       },
       "sector": "Banking",
       "source_url": "https://ncbagroup.com/wp-content/uploads/2026/06/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
       "ticker": "NCBA",
       "tier": "Watch",
-      "why": "NCBA (Watch): 3.1% upside to base fair value KES 92.52; base return 14.4% a year beats the 12.64% hurdle. Insufficient valuation cushion. Moderate risk (beta 0.81; turnover KES 15.9M a day)."
+      "why": "NCBA (Watch): 3.1% upside to base fair value KES 92.52; base return 14.4% a year beats the 12.64% hurdle. Insufficient valuation cushion. Moderate risk (beta 0.81; turnover KES 15.5M a day)."
     },
     {
       "agree": 1,
@@ -573,7 +573,7 @@
         "FY2019 dps omitted; the 2019 dividend (KES 9.5bn total) was declared and then withdrawn in 2020 to protect core capital, and the per-share amount was not printed in the documents opened",
         "FY2019 roe, cost_to_income and core_capital_ratio come from the FY2020 investor briefing presentation, whose direct PDF URL was not captured (cited via the investor relations page)"
       ],
-      "composite": 0.49360190327243914,
+      "composite": 0.5114045607483181,
       "conviction": {
         "failed": [
           "Valuation",
@@ -684,7 +684,7 @@
       },
       "dividend_yield": 0.057356608478802994,
       "driver": {
-        "contribution": 0.2819342087937068,
+        "contribution": 0.2997368662695858,
         "label": "momentum",
         "signal": "momentum"
       },
@@ -718,7 +718,7 @@
       "name": "Equity Group Holdings",
       "notices": [],
       "price": 100.25,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": 0.10952885323972804,
         "bear": -0.1464202839790928,
@@ -747,7 +747,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 123.5M a day",
+            "detail": "turnover KES 121.2M a day",
             "level": "Low",
             "name": "Liquidity"
           },
@@ -802,7 +802,7 @@
         "FY2018 is a prior-year comparative from the FY2019 announcement (the original FY2018 announcement is not on nse.co.ke). The FY2019 statement of changes in equity shows an accounting policy change of -14 to retained earnings at 1 Jan 2018. FY2018 dps 35.00 derived from the printed dividend for the year of KSh 3,500m / 100m shares (per-share amount not printed).",
         "FY2017 and FY2016 not recorded: no BAT Kenya results files exist on nse.co.ke for those years and batkenya.com returns 403. A web search summary quoted FY2017 figures, but the underlying document could not be opened, so nothing was recorded."
       ],
-      "composite": 0.47082788018425775,
+      "composite": 0.49121295681892596,
       "conviction": {
         "failed": [
           "Valuation",
@@ -929,7 +929,7 @@
       "name": "British American Tobacco Kenya",
       "notices": [],
       "price": 497.5,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": -0.006206554585569185,
         "bear": -0.07099492534189833,
@@ -958,7 +958,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 6.5M a day",
+            "detail": "turnover KES 6.7M a day",
             "level": "Moderate",
             "name": "Liquidity"
           },
@@ -986,16 +986,16 @@
         "label": "Low",
         "level": "Low",
         "missing": [],
-        "summary": "Low risk: turnover KES 6.5M a day; bear case -7.1% a year."
+        "summary": "Low risk: turnover KES 6.7M a day; bear case -7.1% a year."
       },
       "sector": "Manufacturing",
       "source_url": "https://africanfinancials.com/document/ke-bat-2025-ar-00/",
       "ticker": "BAT",
       "tier": "Avoid",
-      "why": "BAT (Avoid): 33.6% downside to base fair value KES 330.16; base return -0.6% a year trails the 12.64% hurdle. Price above the middle estimate. Low risk (turnover KES 6.5M a day; bear case -7.1% a year)."
+      "why": "BAT (Avoid): 33.6% downside to base fair value KES 330.16; base return -0.6% a year trails the 12.64% hurdle. Price above the middle estimate. Low risk (turnover KES 6.7M a day; bear case -7.1% a year)."
     }
   ],
-  "price_date": "2026-12-31",
+  "price_date": "2027-01-01",
   "ranking": [
     {
       "agree": 1,
@@ -1011,7 +1011,7 @@
         "FY2019 dps omitted; the 2019 dividend (KES 9.5bn total) was declared and then withdrawn in 2020 to protect core capital, and the per-share amount was not printed in the documents opened",
         "FY2019 roe, cost_to_income and core_capital_ratio come from the FY2020 investor briefing presentation, whose direct PDF URL was not captured (cited via the investor relations page)"
       ],
-      "composite": 0.49360190327243914,
+      "composite": 0.5114045607483181,
       "conviction": {
         "failed": [
           "Valuation",
@@ -1122,7 +1122,7 @@
       },
       "dividend_yield": 0.057356608478802994,
       "driver": {
-        "contribution": 0.2819342087937068,
+        "contribution": 0.2997368662695858,
         "label": "momentum",
         "signal": "momentum"
       },
@@ -1156,7 +1156,7 @@
       "name": "Equity Group Holdings",
       "notices": [],
       "price": 100.25,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": 0.10952885323972804,
         "bear": -0.1464202839790928,
@@ -1185,7 +1185,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 123.5M a day",
+            "detail": "turnover KES 121.2M a day",
             "level": "Low",
             "name": "Liquidity"
           },
@@ -1240,7 +1240,7 @@
         "FY2018 is a prior-year comparative from the FY2019 announcement (the original FY2018 announcement is not on nse.co.ke). The FY2019 statement of changes in equity shows an accounting policy change of -14 to retained earnings at 1 Jan 2018. FY2018 dps 35.00 derived from the printed dividend for the year of KSh 3,500m / 100m shares (per-share amount not printed).",
         "FY2017 and FY2016 not recorded: no BAT Kenya results files exist on nse.co.ke for those years and batkenya.com returns 403. A web search summary quoted FY2017 figures, but the underlying document could not be opened, so nothing was recorded."
       ],
-      "composite": 0.47082788018425775,
+      "composite": 0.49121295681892596,
       "conviction": {
         "failed": [
           "Valuation",
@@ -1367,7 +1367,7 @@
       "name": "British American Tobacco Kenya",
       "notices": [],
       "price": 497.5,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": -0.006206554585569185,
         "bear": -0.07099492534189833,
@@ -1396,7 +1396,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 6.5M a day",
+            "detail": "turnover KES 6.7M a day",
             "level": "Moderate",
             "name": "Liquidity"
           },
@@ -1424,13 +1424,13 @@
         "label": "Low",
         "level": "Low",
         "missing": [],
-        "summary": "Low risk: turnover KES 6.5M a day; bear case -7.1% a year."
+        "summary": "Low risk: turnover KES 6.7M a day; bear case -7.1% a year."
       },
       "sector": "Manufacturing",
       "source_url": "https://africanfinancials.com/document/ke-bat-2025-ar-00/",
       "ticker": "BAT",
       "tier": "Avoid",
-      "why": "BAT (Avoid): 33.6% downside to base fair value KES 330.16; base return -0.6% a year trails the 12.64% hurdle. Price above the middle estimate. Low risk (turnover KES 6.5M a day; bear case -7.1% a year)."
+      "why": "BAT (Avoid): 33.6% downside to base fair value KES 330.16; base return -0.6% a year trails the 12.64% hurdle. Price above the middle estimate. Low risk (turnover KES 6.7M a day; bear case -7.1% a year)."
     },
     {
       "agree": 1,
@@ -1450,7 +1450,7 @@
         "Delayed reporting: FY2018 statements approved 22 Nov 2018, FY2019 approved 4 Sep 2020 and FY2020 approved 25 Feb 2021 (all past the 30 Oct deadline), so those three records use published_basis noted with the board approval date; the public announcement may have followed by a few days.",
         "FY2022 annual report cash-flow page header mislabels its columns as 2021/2020; the values are FY2022/FY2021 (they tie to the FY2021 report)."
       ],
-      "composite": 0.3267057080919723,
+      "composite": 0.357651176337476,
       "conviction": {
         "failed": [
           "Valuation",
@@ -1549,7 +1549,7 @@
       },
       "dividend_yield": 0.014184397163120567,
       "driver": {
-        "contribution": 0.5814317878455437,
+        "contribution": 0.6123772560910475,
         "label": "momentum",
         "signal": "momentum"
       },
@@ -1575,7 +1575,7 @@
       "name": "Kenya Power and Lighting",
       "notices": [],
       "price": 21.15,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": 0.3145419613175085,
         "bear": -0.1266932063691712,
@@ -1604,7 +1604,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 15.0M a day",
+            "detail": "turnover KES 14.9M a day",
             "level": "Moderate",
             "name": "Liquidity"
           },
@@ -1655,7 +1655,7 @@
         "Private placement on 2025-05-21 raised shares from 1,653.6m to 1,740.1m (derived; no document prints the total)",
         "ROE and cost-to-income are integer-rounded by the company; H1-2026 NPL is the text '9%'"
       ],
-      "composite": 0.32022535644852634,
+      "composite": 0.31797340067807334,
       "conviction": {
         "failed": [
           "Valuation",
@@ -1766,7 +1766,7 @@
       },
       "dividend_yield": 0.0297029702970297,
       "driver": {
-        "contribution": 0.8247491192254854,
+        "contribution": 0.8224971634550324,
         "label": "momentum",
         "signal": "momentum"
       },
@@ -1800,7 +1800,7 @@
       "name": "I&M Group",
       "notices": [],
       "price": 75.75,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": -0.062387752037146464,
         "bear": -0.19850694324650536,
@@ -1829,7 +1829,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 17.3M a day",
+            "detail": "turnover KES 17.0M a day",
             "level": "Moderate",
             "name": "Liquidity"
           },
@@ -1866,6 +1866,234 @@
       "why": "IMH (Avoid): 40.0% downside to base fair value KES 45.49; base return -6.2% a year trails the 12.64% hurdle. Price above the middle estimate. High risk (bear case -19.9% a year; fair value spread 2.9x (29.5 to 84.8))."
     },
     {
+      "agree": 0,
+      "agree_needed": 3,
+      "base": 0.00404012660479749,
+      "bear": -0.10417177496836169,
+      "binding": "Avoid: only 0 of 5 valuation models show 15% or more upside, needs 3; base return 0.4% does not beat the 12.64% hurdle.",
+      "bull": 0.08717612667039401,
+      "company_notes": [
+        "FY2023 NPL is the original 16.1% (restated to 16.7%)",
+        "FY2016 not recorded; only source found is the 2018/2019 annual report five-year summaries (KSh billion, one decimal; PAT includes minority interest; FY2016 NPL printed 4.6% in AR 2018 vs 4.3% in AR 2019); no FY2016/FY2017 CBK statement or 2017 annual report found on co-opbank.co.ke",
+        "FY2018 npl_ratio 11.2% as printed in FY2018 presentation; FY2019 annual report and presentation restate FY2018 NPL to 10.3% (IFRS 9 / definition change)",
+        "FY2018 total_assets 413,670.710m per 2018 annual report; FY2019 CBK statement comparative prints 413,413.215m (restated); original recorded",
+        "FY2017 npl_ratio 7.1% per AR 2018 five-year summary; AR 2019 five-year summary prints 7.0%",
+        "FY2020 npl_ratio printed 18.1% in IR 2020 key highlights and 18.2% (group) elsewhere in IR 2020; 18.1% recorded; bank-only 16.5%",
+        "FY2021 npl_ratio 14% group as printed (one decimal not available); bank-only 12.7%",
+        "shares_outstanding 5,867,174,695 issued shares per 2022 integrated report shareholder profile (balance sheet share capital prints KES 5,867,180k); constant over FY2017-FY2022",
+        "net_income and total_equity are attributable to equity holders of the parent (non-controlling interests excluded), taken from annual/integrated reports; CBK-format statements print total equity including NCI"
+      ],
+      "composite": 0.274688765489337,
+      "conviction": {
+        "failed": [
+          "Valuation",
+          "Return"
+        ],
+        "flag": false,
+        "gates": [
+          {
+            "detail": "0 of 5 models show at least 15% upside, needs 3",
+            "name": "Valuation",
+            "passed": false
+          },
+          {
+            "detail": "quality gate pass, score 1.00, needs pass and 0.67",
+            "name": "Quality",
+            "passed": true
+          },
+          {
+            "detail": "liquid, fresh price and results, enough history, positive EPS",
+            "name": "Screen",
+            "passed": true
+          },
+          {
+            "detail": "base return 0.4% against the 12.64% hurdle",
+            "name": "Return",
+            "passed": false
+          }
+        ],
+        "held_back": [
+          "Macro rates: stale"
+        ]
+      },
+      "decision": {
+        "agreement": "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
+        "changes": [
+          "With every estimate held fixed, the valuation cushion rule passes at KES 24.05 or lower. This is a conditional rule threshold, not a price target or a Buy instruction. Peer prices, bond yields and new filings can move the estimates. All other entry and evidence checks still apply.",
+          "A new price, reviewed filing or benchmark rate must produce a modelled return above the hurdle, with the other entry rules still passing."
+        ],
+        "checks": [
+          {
+            "detail": "Price age, trading activity, history and earnings checks pass.",
+            "name": "Trading and data screen",
+            "passed": true
+          },
+          {
+            "detail": "The entry health check passes; stricter checks are separate.",
+            "name": "Business health",
+            "passed": true
+          },
+          {
+            "detail": "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
+            "name": "Valuation cushion",
+            "passed": false
+          },
+          {
+            "detail": "The middle case is 0.4% a year over 3 years, at or below the 12.64% return hurdle.",
+            "name": "Return hurdle",
+            "passed": false
+          }
+        ],
+        "cushion_fraction": 0.15,
+        "cushion_price": 24.05,
+        "holder_note": "These entry rules do not decide whether to sell an existing holding.",
+        "models": [
+          {
+            "name": "Peer earnings multiple",
+            "passes": false,
+            "value": 33.61884569698078
+          },
+          {
+            "name": "Peer book-value multiple",
+            "passes": false,
+            "value": 33.527545465935724
+          },
+          {
+            "name": "Bank book-value model",
+            "passes": false,
+            "value": 27.66759247437943
+          },
+          {
+            "name": "Earnings power",
+            "passes": false,
+            "value": 22.03441880996713
+          },
+          {
+            "name": "Dividend model",
+            "passes": false,
+            "value": 20.41219715020512
+          }
+        ],
+        "reason": "Price above the middle estimate",
+        "return_context": "The middle case is 0.4% a year over 3 years, at or below the 12.64% return hurdle.",
+        "verify": [
+          "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
+          "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
+          "Macro rates: stale"
+        ],
+        "why": [
+          "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
+          "The middle case is 0.4% a year over 3 years, at or below the 12.64% return hurdle."
+        ]
+      },
+      "dispersed": false,
+      "dividend_context": {
+        "basis": "Trailing regular dividends, before tax",
+        "note": "Recorded ex dates in the past 365 days; proxy dates may be used. Specials excluded.",
+        "value": 0.038560411311053984
+      },
+      "dividend_yield": 0.038560411311053984,
+      "driver": {
+        "contribution": 0.34856864085285466,
+        "label": "momentum",
+        "signal": "momentum"
+      },
+      "estimate_reliable": true,
+      "fair_base": 27.66759247437943,
+      "fair_high": 33.61884569698078,
+      "fair_low": 20.41219715020512,
+      "filings": [
+        {
+          "period": "FY2025",
+          "published": "2026-05-02",
+          "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/03/CO-OP-Bank-Financials-2025.pdf"
+        },
+        {
+          "period": "H1-2026",
+          "published": "2026-08-30",
+          "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/48626-CO-OP-BANK-Q2-2026-FINANCIALS-12-8-26.pdf"
+        }
+      ],
+      "latest_period": "FY2025",
+      "model_spread": 1.6469978929555333,
+      "model_values": {
+        "earnings_power": 22.03441880996713,
+        "gordon_ddm": 20.41219715020512,
+        "justified_pb": 27.66759247437943,
+        "sector_pb": 33.527545465935724,
+        "sector_pe": 33.61884569698078
+      },
+      "models": 5,
+      "mos": -0.28875083613420494,
+      "name": "Co-operative Bank of Kenya",
+      "notices": [],
+      "price": 38.9,
+      "price_date": "2027-01-01",
+      "projection": {
+        "base": 0.00404012660479749,
+        "bear": -0.10417177496836169,
+        "bull": 0.08717612667039401,
+        "cost_drag": 0.012133333333333335,
+        "dividend_yield_net": 0.06105398457583547,
+        "drivers": {
+          "costs": -0.012133333333333335,
+          "dividends": 0.06105398457583547,
+          "growth": 0.07,
+          "repricing": -0.11488052463770475
+        },
+        "years": 3
+      },
+      "rank": 5,
+      "risk": {
+        "factors": [
+          {
+            "detail": "volatility 29%",
+            "level": "Moderate",
+            "name": "Volatility"
+          },
+          {
+            "detail": "beta 1.01",
+            "level": "Moderate",
+            "name": "Beta"
+          },
+          {
+            "detail": "turnover KES 24.1M a day",
+            "level": "Low",
+            "name": "Liquidity"
+          },
+          {
+            "detail": "bear case -10.4% a year",
+            "level": "High",
+            "name": "Downside"
+          },
+          {
+            "detail": "fair value spread 1.6x (20.4 to 33.6)",
+            "level": "Moderate",
+            "name": "Valuation spread"
+          },
+          {
+            "detail": "NPL ratio 13.9%, stable or falling",
+            "level": "Moderate",
+            "name": "Balance sheet"
+          },
+          {
+            "detail": "no profit warning or suspension on file",
+            "level": "Low",
+            "name": "Events"
+          }
+        ],
+        "label": "Moderate",
+        "level": "Moderate",
+        "missing": [],
+        "summary": "Moderate risk: bear case -10.4% a year; volatility 29%; beta 1.01 (+2 more)."
+      },
+      "sector": "Banking",
+      "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/03/CO-OP-Bank-Financials-2025.pdf",
+      "ticker": "COOP",
+      "tier": "Avoid",
+      "why": "COOP (Avoid): 28.9% downside to base fair value KES 27.67; base return 0.4% a year trails the 12.64% hurdle. Price above the middle estimate. Moderate risk (bear case -10.4% a year; volatility 29%)."
+    },
+    {
       "agree": 2,
       "agree_needed": 3,
       "base": 0.13447174077826446,
@@ -1882,7 +2110,7 @@
         "FY2019 npl_ratio computed from statement gross NPL 63,396m; 2020 integrated report narrative cites FY2019 NPLs of KES 66.2bn (11.3%), not reconciled",
         "core_capital_ratio and gross NPL taken from the CBK-format statements (group); integrated report ratios may differ slightly"
       ],
-      "composite": 0.2961146621277164,
+      "composite": 0.2626242038373987,
       "conviction": {
         "failed": [
           "Valuation",
@@ -2028,7 +2256,7 @@
       "name": "KCB Group",
       "notices": [],
       "price": 90.75,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": 0.13447174077826446,
         "bear": -0.24675558352710253,
@@ -2043,7 +2271,7 @@
         },
         "years": 3
       },
-      "rank": 5,
+      "rank": 6,
       "risk": {
         "factors": [
           {
@@ -2057,7 +2285,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 59.5M a day",
+            "detail": "turnover KES 58.6M a day",
             "level": "Low",
             "name": "Liquidity"
           },
@@ -2098,234 +2326,6 @@
     {
       "agree": 0,
       "agree_needed": 3,
-      "base": 0.00404012660479749,
-      "bear": -0.10417177496836169,
-      "binding": "Avoid: only 0 of 5 valuation models show 15% or more upside, needs 3; base return 0.4% does not beat the 12.64% hurdle.",
-      "bull": 0.08717612667039401,
-      "company_notes": [
-        "FY2023 NPL is the original 16.1% (restated to 16.7%)",
-        "FY2016 not recorded; only source found is the 2018/2019 annual report five-year summaries (KSh billion, one decimal; PAT includes minority interest; FY2016 NPL printed 4.6% in AR 2018 vs 4.3% in AR 2019); no FY2016/FY2017 CBK statement or 2017 annual report found on co-opbank.co.ke",
-        "FY2018 npl_ratio 11.2% as printed in FY2018 presentation; FY2019 annual report and presentation restate FY2018 NPL to 10.3% (IFRS 9 / definition change)",
-        "FY2018 total_assets 413,670.710m per 2018 annual report; FY2019 CBK statement comparative prints 413,413.215m (restated); original recorded",
-        "FY2017 npl_ratio 7.1% per AR 2018 five-year summary; AR 2019 five-year summary prints 7.0%",
-        "FY2020 npl_ratio printed 18.1% in IR 2020 key highlights and 18.2% (group) elsewhere in IR 2020; 18.1% recorded; bank-only 16.5%",
-        "FY2021 npl_ratio 14% group as printed (one decimal not available); bank-only 12.7%",
-        "shares_outstanding 5,867,174,695 issued shares per 2022 integrated report shareholder profile (balance sheet share capital prints KES 5,867,180k); constant over FY2017-FY2022",
-        "net_income and total_equity are attributable to equity holders of the parent (non-controlling interests excluded), taken from annual/integrated reports; CBK-format statements print total equity including NCI"
-      ],
-      "composite": 0.2731018843366823,
-      "conviction": {
-        "failed": [
-          "Valuation",
-          "Return"
-        ],
-        "flag": false,
-        "gates": [
-          {
-            "detail": "0 of 5 models show at least 15% upside, needs 3",
-            "name": "Valuation",
-            "passed": false
-          },
-          {
-            "detail": "quality gate pass, score 1.00, needs pass and 0.67",
-            "name": "Quality",
-            "passed": true
-          },
-          {
-            "detail": "liquid, fresh price and results, enough history, positive EPS",
-            "name": "Screen",
-            "passed": true
-          },
-          {
-            "detail": "base return 0.4% against the 12.64% hurdle",
-            "name": "Return",
-            "passed": false
-          }
-        ],
-        "held_back": [
-          "Macro rates: stale"
-        ]
-      },
-      "decision": {
-        "agreement": "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
-        "changes": [
-          "With every estimate held fixed, the valuation cushion rule passes at KES 24.05 or lower. This is a conditional rule threshold, not a price target or a Buy instruction. Peer prices, bond yields and new filings can move the estimates. All other entry and evidence checks still apply.",
-          "A new price, reviewed filing or benchmark rate must produce a modelled return above the hurdle, with the other entry rules still passing."
-        ],
-        "checks": [
-          {
-            "detail": "Price age, trading activity, history and earnings checks pass.",
-            "name": "Trading and data screen",
-            "passed": true
-          },
-          {
-            "detail": "The entry health check passes; stricter checks are separate.",
-            "name": "Business health",
-            "passed": true
-          },
-          {
-            "detail": "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
-            "name": "Valuation cushion",
-            "passed": false
-          },
-          {
-            "detail": "The middle case is 0.4% a year over 3 years, at or below the 12.64% return hurdle.",
-            "name": "Return hurdle",
-            "passed": false
-          }
-        ],
-        "cushion_fraction": 0.15,
-        "cushion_price": 24.05,
-        "holder_note": "These entry rules do not decide whether to sell an existing holding.",
-        "models": [
-          {
-            "name": "Peer earnings multiple",
-            "passes": false,
-            "value": 33.61884569698078
-          },
-          {
-            "name": "Peer book-value multiple",
-            "passes": false,
-            "value": 33.527545465935724
-          },
-          {
-            "name": "Bank book-value model",
-            "passes": false,
-            "value": 27.66759247437943
-          },
-          {
-            "name": "Earnings power",
-            "passes": false,
-            "value": 22.03441880996713
-          },
-          {
-            "name": "Dividend model",
-            "passes": false,
-            "value": 20.41219715020512
-          }
-        ],
-        "reason": "Price above the middle estimate",
-        "return_context": "The middle case is 0.4% a year over 3 years, at or below the 12.64% return hurdle.",
-        "verify": [
-          "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
-          "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: stale"
-        ],
-        "why": [
-          "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
-          "The middle case is 0.4% a year over 3 years, at or below the 12.64% return hurdle."
-        ]
-      },
-      "dispersed": false,
-      "dividend_context": {
-        "basis": "Trailing regular dividends, before tax",
-        "note": "Recorded ex dates in the past 365 days; proxy dates may be used. Specials excluded.",
-        "value": 0.038560411311053984
-      },
-      "dividend_yield": 0.038560411311053984,
-      "driver": {
-        "contribution": 0.3469817597001999,
-        "label": "momentum",
-        "signal": "momentum"
-      },
-      "estimate_reliable": true,
-      "fair_base": 27.66759247437943,
-      "fair_high": 33.61884569698078,
-      "fair_low": 20.41219715020512,
-      "filings": [
-        {
-          "period": "FY2025",
-          "published": "2026-05-02",
-          "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/03/CO-OP-Bank-Financials-2025.pdf"
-        },
-        {
-          "period": "H1-2026",
-          "published": "2026-08-30",
-          "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/48626-CO-OP-BANK-Q2-2026-FINANCIALS-12-8-26.pdf"
-        }
-      ],
-      "latest_period": "FY2025",
-      "model_spread": 1.6469978929555333,
-      "model_values": {
-        "earnings_power": 22.03441880996713,
-        "gordon_ddm": 20.41219715020512,
-        "justified_pb": 27.66759247437943,
-        "sector_pb": 33.527545465935724,
-        "sector_pe": 33.61884569698078
-      },
-      "models": 5,
-      "mos": -0.28875083613420494,
-      "name": "Co-operative Bank of Kenya",
-      "notices": [],
-      "price": 38.9,
-      "price_date": "2026-12-31",
-      "projection": {
-        "base": 0.00404012660479749,
-        "bear": -0.10417177496836169,
-        "bull": 0.08717612667039401,
-        "cost_drag": 0.012133333333333335,
-        "dividend_yield_net": 0.06105398457583547,
-        "drivers": {
-          "costs": -0.012133333333333335,
-          "dividends": 0.06105398457583547,
-          "growth": 0.07,
-          "repricing": -0.11488052463770475
-        },
-        "years": 3
-      },
-      "rank": 6,
-      "risk": {
-        "factors": [
-          {
-            "detail": "volatility 29%",
-            "level": "Moderate",
-            "name": "Volatility"
-          },
-          {
-            "detail": "beta 1.01",
-            "level": "Moderate",
-            "name": "Beta"
-          },
-          {
-            "detail": "turnover KES 24.0M a day",
-            "level": "Low",
-            "name": "Liquidity"
-          },
-          {
-            "detail": "bear case -10.4% a year",
-            "level": "High",
-            "name": "Downside"
-          },
-          {
-            "detail": "fair value spread 1.6x (20.4 to 33.6)",
-            "level": "Moderate",
-            "name": "Valuation spread"
-          },
-          {
-            "detail": "NPL ratio 13.9%, stable or falling",
-            "level": "Moderate",
-            "name": "Balance sheet"
-          },
-          {
-            "detail": "no profit warning or suspension on file",
-            "level": "Low",
-            "name": "Events"
-          }
-        ],
-        "label": "Moderate",
-        "level": "Moderate",
-        "missing": [],
-        "summary": "Moderate risk: bear case -10.4% a year; volatility 29%; beta 1.01 (+2 more)."
-      },
-      "sector": "Banking",
-      "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/03/CO-OP-Bank-Financials-2025.pdf",
-      "ticker": "COOP",
-      "tier": "Avoid",
-      "why": "COOP (Avoid): 28.9% downside to base fair value KES 27.67; base return 0.4% a year trails the 12.64% hurdle. Price above the middle estimate. Moderate risk (bear case -10.4% a year; volatility 29%)."
-    },
-    {
-      "agree": 0,
-      "agree_needed": 3,
       "base": 0.011354809698544807,
       "bear": -0.09809678190635156,
       "binding": "Avoid: only 0 of 5 valuation models show 15% or more upside, needs 3; base return 1.1% does not beat the 12.64% hurdle.",
@@ -2342,7 +2342,7 @@
         "FY2020 dividend suspended (COVID-19); dps recorded as 0",
         "FY2019 CBK-format statement on the IR site is a scanned image; FY2019 taken from the 2019 integrated report"
       ],
-      "composite": 0.14871710416897263,
+      "composite": 0.25179726819879933,
       "conviction": {
         "failed": [
           "Valuation",
@@ -2487,7 +2487,7 @@
       "name": "Absa Bank Kenya",
       "notices": [],
       "price": 30.55,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": 0.011354809698544807,
         "bear": -0.09809678190635156,
@@ -2516,7 +2516,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 26.8M a day",
+            "detail": "turnover KES 26.2M a day",
             "level": "Low",
             "name": "Liquidity"
           },
@@ -2562,7 +2562,7 @@
       "company_notes": [
         "H1-2026 statements are image-only and were read by OCR; H1-2026 omits EPS and core capital"
       ],
-      "composite": 0.023444456686220055,
+      "composite": 0.015704499944255018,
       "conviction": {
         "failed": [
           "Valuation",
@@ -2675,7 +2675,7 @@
       },
       "dividend_yield": 0.04851752021563342,
       "driver": {
-        "contribution": 0.5031798246270909,
+        "contribution": 0.49543986788512584,
         "label": "momentum",
         "signal": "momentum"
       },
@@ -2709,7 +2709,7 @@
       "name": "Diamond Trust Bank Kenya",
       "notices": [],
       "price": 185.5,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": 0.0166157600634605,
         "bear": -0.18991024732643197,
@@ -2794,7 +2794,7 @@
         "long_term_debt = non-current borrowings: none on the balance sheet for FY2017-FY2021 (recorded as 0); FY2022 40.197 and FY2023 205.491.",
         "dps = total dividend declared for the fiscal year: final 0.70 for FY2017-FY2020; FY2021 1.60 = final 0.70 + special 0.90; FY2022 and FY2023 final 1.70 each."
       ],
-      "composite": 0.007755046687138903,
+      "composite": -0.0702850414554155,
       "conviction": {
         "failed": [
           "Valuation",
@@ -2890,7 +2890,7 @@
       },
       "dividend_yield": 0.0589101620029455,
       "driver": {
-        "contribution": 0.17924722224754377,
+        "contribution": 0.10120713410498937,
         "label": "momentum",
         "signal": "momentum"
       },
@@ -2916,7 +2916,7 @@
       "name": "Carbacid Investments",
       "notices": [],
       "price": 33.95,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": -0.09170902652240068,
         "bear": -0.13227231132453324,
@@ -2997,7 +2997,7 @@
         "FY2019 dps 7.05 is interim 1.25 + final 5.80 per the dividend note table (KShs 2,787m); the narrative text quotes a final of KShs 5.82 and a total of about KShs 7",
         "FY2020 roe printed 10.4% in the five-year reviews (one FY2022 report table shows 10.3%); FY2016 roe computed as net_income / closing total_equity because FY2015 equity was not opened"
       ],
-      "composite": -0.16431830291230662,
+      "composite": -0.16457119836609987,
       "conviction": {
         "failed": [
           "Valuation",
@@ -3145,7 +3145,7 @@
       "name": "Stanbic Holdings",
       "notices": [],
       "price": 272.0,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": 0.027063777884368125,
         "bear": -0.024070761223501012,
@@ -3174,7 +3174,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 17.5M a day",
+            "detail": "turnover KES 17.1M a day",
             "level": "Moderate",
             "name": "Liquidity"
           },
@@ -3202,20 +3202,20 @@
         "label": "Moderate",
         "level": "Moderate",
         "missing": [],
-        "summary": "Moderate risk: volatility 27%; turnover KES 17.5M a day; bear case -2.4% a year."
+        "summary": "Moderate risk: volatility 27%; turnover KES 17.1M a day; bear case -2.4% a year."
       },
       "sector": "Banking",
       "source_url": "https://www.stanbicbank.co.ke/static_file/Kenya/Downloadable%20files/Stanbic%20Holdings%20PLC/Financials/2026/Stanbic%20Holdings%20Plc%202025%20Full%20Year%20Financial%20Results.pdf",
       "ticker": "SBIC",
       "tier": "Avoid",
-      "why": "SBIC (Avoid): 26.6% downside to base fair value KES 199.59; base return 2.7% a year trails the 12.64% hurdle. Business health check failed. Moderate risk (volatility 27%; turnover KES 17.5M a day)."
+      "why": "SBIC (Avoid): 26.6% downside to base fair value KES 199.59; base return 2.7% a year trails the 12.64% hurdle. Business health check failed. Moderate risk (volatility 27%; turnover KES 17.1M a day)."
     },
     {
       "agree": 0,
       "agree_needed": 2,
       "base": -0.1998530785992494,
       "bear": -0.21764694769833337,
-      "binding": "Avoid: illiquid (avg turnover KES 402,929); only 0 of 2 valuation models show 15% or more upside, needs 2 (+1 more).",
+      "binding": "Avoid: illiquid (avg turnover KES 396,239); only 0 of 2 valuation models show 15% or more upside, needs 2 (+1 more).",
       "bull": -0.18196221310546,
       "company_notes": [
         "shares_outstanding includes 454.477m redeemable preference shares, matching the printed EPS",
@@ -3227,7 +3227,7 @@
         "FY2019 and FY2022 are prior-year comparatives (FY2020 and FY2023 annual reports respectively); the original FY2019 and FY2022 announcements are not on nse.co.ke.",
         "Most pre-2022 NSE files are scanned images; values were read from rendered page images (FY2016, FY2017, FY2018, FY2019, FY2020, FY2021) and cross-checked by the balance-sheet identity and EPS = profit / 629.542m."
       ],
-      "composite": -0.22233783911965965,
+      "composite": -0.24679353061315157,
       "conviction": {
         "failed": [
           "Valuation",
@@ -3247,7 +3247,7 @@
             "passed": true
           },
           {
-            "detail": "illiquid (avg turnover KES 402,929)",
+            "detail": "illiquid (avg turnover KES 396,239)",
             "name": "Screen",
             "passed": false
           },
@@ -3272,7 +3272,7 @@
         ],
         "checks": [
           {
-            "detail": "illiquid (avg turnover KES 402,929)",
+            "detail": "illiquid (avg turnover KES 396,239)",
             "name": "Trading and data screen",
             "passed": false
           },
@@ -3317,7 +3317,7 @@
           "Balance sheet: not assessed"
         ],
         "why": [
-          "illiquid (avg turnover KES 402,929)",
+          "illiquid (avg turnover KES 396,239)",
           "0 of 2 methods estimate at least 15% upside; 2 must agree. This cushion allows for errors in the estimates.",
           "The middle case is -20.0% a year over 3 years, at or below the 12.64% return hurdle."
         ]
@@ -3362,7 +3362,7 @@
         }
       ],
       "price": 44.9,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": -0.1998530785992494,
         "bear": -0.21764694769833337,
@@ -3451,7 +3451,7 @@
         "EPS is printed to one decimal (FY2023 1.6, FY2022 1.7); net_income/shares gives 1.554 and 1.738, within the 5% check against the rounded print.",
         "total_liabilities + total_equity (parent) is lower than total_assets by the non-controlling interest (FY2023 75,810.0; FY2022 40,232.3, mainly Safaricom Ethiopia); TL + parent equity + NCI ties exactly."
       ],
-      "composite": -0.3142633514589598,
+      "composite": -0.3082911558394452,
       "conviction": {
         "failed": [
           "Valuation",
@@ -3584,7 +3584,7 @@
         }
       ],
       "price": 33.5,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": -0.1873098352728493,
         "bear": -0.2673432113132546,
@@ -3613,7 +3613,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 191.1M a day",
+            "detail": "turnover KES 189.7M a day",
             "level": "Low",
             "name": "Liquidity"
           },
@@ -3670,7 +3670,7 @@
         "FY2023 operating_cash_flow (23,227) is 'net cash generated from operating activities' in the FY2024 summary cash-flow statement; that summary shows FY2024 as 35,650 while the repo FY2024 record carries 36,845, so the repo may use a different cash-flow line. Treat FY2023 OCF comparability with the repo as unverified.",
         "FY2018 dps 0.40 derived from dividends declared in FY2019 of KShs 2,638m (FY2020 annual report equity statement) / 6,594.522m shares; the per-share amount was not printed in an FY2018 source."
       ],
-      "composite": -0.36075153201588456,
+      "composite": -0.3509660109928503,
       "conviction": {
         "failed": [
           "Valuation",
@@ -3792,7 +3792,7 @@
       "name": "KenGen",
       "notices": [],
       "price": 9.5,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": -0.10323212376056741,
         "bear": -0.19600188951658065,
@@ -3821,7 +3821,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 8.8M a day",
+            "detail": "turnover KES 8.9M a day",
             "level": "Moderate",
             "name": "Liquidity"
           },
@@ -3879,7 +3879,7 @@
         "FY2016, FY2018 and FY2023 CBK-format statements are scanned images; annual reports used instead",
         "core_capital_ratio is Bank level"
       ],
-      "composite": -0.37250814953035494,
+      "composite": -0.353507743088901,
       "conviction": {
         "failed": [
           "Valuation",
@@ -4024,7 +4024,7 @@
       "name": "Standard Chartered Bank Kenya",
       "notices": [],
       "price": 343.25,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": -0.06948527744781482,
         "bear": -0.14004550705514615,
@@ -4053,7 +4053,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 35.3M a day",
+            "detail": "turnover KES 34.5M a day",
             "level": "Low",
             "name": "Liquidity"
           },
@@ -4091,6 +4091,235 @@
     },
     {
       "agree": 0,
+      "agree_needed": 3,
+      "base": 0.14390591505467337,
+      "bear": -0.008331555559692954,
+      "binding": "Not a Buy: only 0 of 5 valuation models show 15% or more upside, needs 3.",
+      "bull": 0.19769495646681096,
+      "company_notes": [
+        "H1-2026 net_loans uses the CBK format line, a different definition from the FY IFRS line",
+        "H1-2026 omits shares_outstanding; Nedbank tender offer (unconditional 2026-10-19) did not change the share count",
+        "FY2017 and FY2016 (NIC Group) not recorded. NIC primary documents are only on the Wayback Machine (nic-bank.com uploads) and downloads returned HTTP 429 repeatedly; no NSE or mirror copy found for FY2017",
+        "FY2019 is the merger year under reverse-acquisition accounting. Consolidated figures are heritage CBA to 1 October 2019 and NCBA after; they include a KES 4,161m bargain purchase gain and about KES 1.1bn merger costs. The FY2019 annual report's 2018 comparatives are CBA, so they are not used for FY2018",
+        "FY2019 EPS 8.67 is as published on 902.391m weighted shares; net_income / closing shares (1,497.745m) gives 5.22, so the EPS check fails by construction. FY2020 report restates FY2019 EPS to 7.45 after the 2020 1-for-10 bonus",
+        "FY2019 dps 0.25 is the interim paid by NIC; the proposed final 1.50 (total 1.75) was rescinded because of COVID-19",
+        "FY2018 is NIC Group from the audited 31 Dec 2018 column of the CBK-format Q1 2019 statement. net_income is profit after tax including NCI (the statement does not split it); printed EPS 6.06 on 703.94m shares implies attributable profit of about KES 4,266m. npl_ratio uses gross loans reconstructed as net loans + provisions + interest in suspense",
+        "core_capital_ratio FY2019-FY2022 is NCBA Bank Kenya (bank-level); FY2018 is NIC Group",
+        "npl_ratio computed as stage 3 / gross loans (FY2019-FY2022) and gross NPL / reconstructed gross loans (FY2018)",
+        "roe FY2022-FY2021 printed; FY2020, FY2019 and FY2018 computed as net_income / closing total_equity",
+        "cost_to_income computed as operating expenses excluding impairment / operating income in every year"
+      ],
+      "composite": -0.4902079500002727,
+      "conviction": {
+        "failed": [
+          "Valuation",
+          "Quality"
+        ],
+        "flag": false,
+        "gates": [
+          {
+            "detail": "0 of 5 models show at least 15% upside, needs 3",
+            "name": "Valuation",
+            "passed": false
+          },
+          {
+            "detail": "quality gate pass, score 0.55, needs pass and 0.67",
+            "name": "Quality",
+            "passed": false
+          },
+          {
+            "detail": "liquid, fresh price and results, enough history, positive EPS",
+            "name": "Screen",
+            "passed": true
+          },
+          {
+            "detail": "base return 14.4% against the 12.64% hurdle",
+            "name": "Return",
+            "passed": true
+          }
+        ],
+        "held_back": [
+          "Macro rates: stale"
+        ]
+      },
+      "decision": {
+        "agreement": "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
+        "changes": [
+          "With every estimate held fixed, the valuation cushion rule passes at KES 80.44 or lower. This is a conditional rule threshold, not a price target or a Buy instruction. Peer prices, bond yields and new filings can move the estimates. All other entry and evidence checks still apply."
+        ],
+        "checks": [
+          {
+            "detail": "Price age, trading activity, history and earnings checks pass.",
+            "name": "Trading and data screen",
+            "passed": true
+          },
+          {
+            "detail": "The entry health check passes; stricter checks are separate.",
+            "name": "Business health",
+            "passed": true
+          },
+          {
+            "detail": "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
+            "name": "Valuation cushion",
+            "passed": false
+          },
+          {
+            "detail": "The middle case is 14.4% a year over 3 years, above the 12.64% return hurdle.",
+            "name": "Return hurdle",
+            "passed": true
+          }
+        ],
+        "cushion_fraction": 0.15,
+        "cushion_price": 80.44,
+        "holder_note": "These entry rules do not decide whether to sell an existing holding.",
+        "models": [
+          {
+            "name": "Peer earnings multiple",
+            "passes": false,
+            "value": 101.24405276959094
+          },
+          {
+            "name": "Peer book-value multiple",
+            "passes": false,
+            "value": 99.17294405322103
+          },
+          {
+            "name": "Bank book-value model",
+            "passes": false,
+            "value": 92.51727950486466
+          },
+          {
+            "name": "Earnings power",
+            "passes": false,
+            "value": 70.18277042337068
+          },
+          {
+            "name": "Dividend model",
+            "passes": false,
+            "value": 62.089869806017504
+          }
+        ],
+        "reason": "Insufficient valuation cushion",
+        "return_context": "The middle case is 14.4% a year over 3 years, above the 12.64% return hurdle.",
+        "verify": [
+          "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
+          "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
+          "Macro rates: stale"
+        ],
+        "why": [
+          "The middle case is 14.4% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock.",
+          "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates."
+        ]
+      },
+      "dispersed": false,
+      "dividend_context": {
+        "basis": "Trailing regular dividends, before tax",
+        "note": "Recorded ex dates in the past 365 days; proxy dates may be used. Specials excluded.",
+        "value": 0.09303621169916435
+      },
+      "dividend_yield": 0.09303621169916435,
+      "driver": {
+        "contribution": 0.29257313449131855,
+        "label": "dividend yield",
+        "signal": "dividend_yield"
+      },
+      "estimate_reliable": true,
+      "fair_base": 92.51727950486466,
+      "fair_high": 101.24405276959094,
+      "fair_low": 62.089869806017504,
+      "filings": [
+        {
+          "period": "FY2025",
+          "published": "2026-05-02",
+          "url": "https://ncbagroup.com/wp-content/uploads/2026/06/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf"
+        },
+        {
+          "period": "H1-2026",
+          "published": "2026-08-30",
+          "url": "https://ncbagroup.com/wp-content/uploads/2026/08/NCBA-Group-H1-2026-Unaudited-Financials.pdf"
+        }
+      ],
+      "latest_period": "FY2025",
+      "model_spread": 1.630605009897746,
+      "model_values": {
+        "earnings_power": 70.18277042337068,
+        "gordon_ddm": 62.089869806017504,
+        "justified_pb": 92.51727950486466,
+        "sector_pb": 99.17294405322103,
+        "sector_pe": 101.24405276959094
+      },
+      "models": 5,
+      "mos": 0.030833197825790082,
+      "name": "NCBA Group",
+      "notices": [],
+      "price": 89.75,
+      "price_date": "2027-01-01",
+      "projection": {
+        "base": 0.14390591505467337,
+        "bear": -0.008331555559692954,
+        "bull": 0.19769495646681096,
+        "cost_drag": 0.012133333333333335,
+        "dividend_yield_net": 0.07515320334261838,
+        "drivers": {
+          "costs": -0.012133333333333335,
+          "dividends": 0.07515320334261838,
+          "growth": 0.07,
+          "repricing": 0.01088604504538817
+        },
+        "years": 3
+      },
+      "rank": 15,
+      "risk": {
+        "factors": [
+          {
+            "detail": "volatility 19%",
+            "level": "Low",
+            "name": "Volatility"
+          },
+          {
+            "detail": "beta 0.81",
+            "level": "Moderate",
+            "name": "Beta"
+          },
+          {
+            "detail": "turnover KES 15.5M a day",
+            "level": "Moderate",
+            "name": "Liquidity"
+          },
+          {
+            "detail": "bear case -0.8% a year",
+            "level": "Moderate",
+            "name": "Downside"
+          },
+          {
+            "detail": "fair value spread 1.6x (62.1 to 101.2)",
+            "level": "Moderate",
+            "name": "Valuation spread"
+          },
+          {
+            "detail": "NPL ratio 10.5%, rising",
+            "level": "Moderate",
+            "name": "Balance sheet"
+          },
+          {
+            "detail": "no profit warning or suspension on file",
+            "level": "Low",
+            "name": "Events"
+          }
+        ],
+        "label": "Moderate",
+        "level": "Moderate",
+        "missing": [],
+        "summary": "Moderate risk: beta 0.81; turnover KES 15.5M a day; bear case -0.8% a year (+2 more)."
+      },
+      "sector": "Banking",
+      "source_url": "https://ncbagroup.com/wp-content/uploads/2026/06/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
+      "ticker": "NCBA",
+      "tier": "Watch",
+      "why": "NCBA (Watch): 3.1% upside to base fair value KES 92.52; base return 14.4% a year beats the 12.64% hurdle. Insufficient valuation cushion. Moderate risk (beta 0.81; turnover KES 15.5M a day)."
+    },
+    {
+      "agree": 0,
       "agree_needed": 2,
       "base": -0.22033957564206258,
       "bear": -0.2926400935799462,
@@ -4103,7 +4332,7 @@
         "long_term_debt = non-current borrowings only; non-current lease liabilities (from FY2020, IFRS 16) and finance lease liabilities (FY2017) are excluded and stated in each source_note.",
         "FY2021 dps recorded as 0: the directors declared no interim or final dividend for the year (COVID-19)."
       ],
-      "composite": -0.45480448397262496,
+      "composite": -0.49843420169644814,
       "conviction": {
         "failed": [
           "Valuation",
@@ -4225,7 +4454,7 @@
       "name": "East African Breweries",
       "notices": [],
       "price": 272.25,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": -0.22033957564206258,
         "bear": -0.2926400935799462,
@@ -4240,7 +4469,7 @@
         },
         "years": 3
       },
-      "rank": 15,
+      "rank": 16,
       "risk": {
         "factors": [
           {
@@ -4254,7 +4483,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 66.0M a day",
+            "detail": "turnover KES 64.6M a day",
             "level": "Low",
             "name": "Liquidity"
           },
@@ -4289,238 +4518,9 @@
       "ticker": "EABL",
       "tier": "Avoid",
       "why": "EABL (Avoid): 65.9% downside to base fair value KES 92.81; base return -22.0% a year trails the 12.64% hurdle. Price above the middle estimate. Moderate risk (bear case -29.3% a year; fair value spread 1.6x (72.4 to 113.2))."
-    },
-    {
-      "agree": 0,
-      "agree_needed": 3,
-      "base": 0.14390591505467337,
-      "bear": -0.008331555559692954,
-      "binding": "Not a Buy: only 0 of 5 valuation models show 15% or more upside, needs 3.",
-      "bull": 0.19769495646681096,
-      "company_notes": [
-        "H1-2026 net_loans uses the CBK format line, a different definition from the FY IFRS line",
-        "H1-2026 omits shares_outstanding; Nedbank tender offer (unconditional 2026-10-19) did not change the share count",
-        "FY2017 and FY2016 (NIC Group) not recorded. NIC primary documents are only on the Wayback Machine (nic-bank.com uploads) and downloads returned HTTP 429 repeatedly; no NSE or mirror copy found for FY2017",
-        "FY2019 is the merger year under reverse-acquisition accounting. Consolidated figures are heritage CBA to 1 October 2019 and NCBA after; they include a KES 4,161m bargain purchase gain and about KES 1.1bn merger costs. The FY2019 annual report's 2018 comparatives are CBA, so they are not used for FY2018",
-        "FY2019 EPS 8.67 is as published on 902.391m weighted shares; net_income / closing shares (1,497.745m) gives 5.22, so the EPS check fails by construction. FY2020 report restates FY2019 EPS to 7.45 after the 2020 1-for-10 bonus",
-        "FY2019 dps 0.25 is the interim paid by NIC; the proposed final 1.50 (total 1.75) was rescinded because of COVID-19",
-        "FY2018 is NIC Group from the audited 31 Dec 2018 column of the CBK-format Q1 2019 statement. net_income is profit after tax including NCI (the statement does not split it); printed EPS 6.06 on 703.94m shares implies attributable profit of about KES 4,266m. npl_ratio uses gross loans reconstructed as net loans + provisions + interest in suspense",
-        "core_capital_ratio FY2019-FY2022 is NCBA Bank Kenya (bank-level); FY2018 is NIC Group",
-        "npl_ratio computed as stage 3 / gross loans (FY2019-FY2022) and gross NPL / reconstructed gross loans (FY2018)",
-        "roe FY2022-FY2021 printed; FY2020, FY2019 and FY2018 computed as net_income / closing total_equity",
-        "cost_to_income computed as operating expenses excluding impairment / operating income in every year"
-      ],
-      "composite": -0.4715103429941368,
-      "conviction": {
-        "failed": [
-          "Valuation",
-          "Quality"
-        ],
-        "flag": false,
-        "gates": [
-          {
-            "detail": "0 of 5 models show at least 15% upside, needs 3",
-            "name": "Valuation",
-            "passed": false
-          },
-          {
-            "detail": "quality gate pass, score 0.55, needs pass and 0.67",
-            "name": "Quality",
-            "passed": false
-          },
-          {
-            "detail": "liquid, fresh price and results, enough history, positive EPS",
-            "name": "Screen",
-            "passed": true
-          },
-          {
-            "detail": "base return 14.4% against the 12.64% hurdle",
-            "name": "Return",
-            "passed": true
-          }
-        ],
-        "held_back": [
-          "Macro rates: stale"
-        ]
-      },
-      "decision": {
-        "agreement": "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
-        "changes": [
-          "With every estimate held fixed, the valuation cushion rule passes at KES 80.44 or lower. This is a conditional rule threshold, not a price target or a Buy instruction. Peer prices, bond yields and new filings can move the estimates. All other entry and evidence checks still apply."
-        ],
-        "checks": [
-          {
-            "detail": "Price age, trading activity, history and earnings checks pass.",
-            "name": "Trading and data screen",
-            "passed": true
-          },
-          {
-            "detail": "The entry health check passes; stricter checks are separate.",
-            "name": "Business health",
-            "passed": true
-          },
-          {
-            "detail": "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates.",
-            "name": "Valuation cushion",
-            "passed": false
-          },
-          {
-            "detail": "The middle case is 14.4% a year over 3 years, above the 12.64% return hurdle.",
-            "name": "Return hurdle",
-            "passed": true
-          }
-        ],
-        "cushion_fraction": 0.15,
-        "cushion_price": 80.44,
-        "holder_note": "These entry rules do not decide whether to sell an existing holding.",
-        "models": [
-          {
-            "name": "Peer earnings multiple",
-            "passes": false,
-            "value": 101.24405276959094
-          },
-          {
-            "name": "Peer book-value multiple",
-            "passes": false,
-            "value": 99.17294405322103
-          },
-          {
-            "name": "Bank book-value model",
-            "passes": false,
-            "value": 92.51727950486466
-          },
-          {
-            "name": "Earnings power",
-            "passes": false,
-            "value": 70.18277042337068
-          },
-          {
-            "name": "Dividend model",
-            "passes": false,
-            "value": 62.089869806017504
-          }
-        ],
-        "reason": "Insufficient valuation cushion",
-        "return_context": "The middle case is 14.4% a year over 3 years, above the 12.64% return hurdle.",
-        "verify": [
-          "Read the annual filing and any more recent interim results; verify earnings, dividends and share changes.",
-          "Review company notices and the assumptions behind the valuation; a fresh feed does not prove accuracy.",
-          "Macro rates: stale"
-        ],
-        "why": [
-          "The middle case is 14.4% a year over 3 years, above the 12.64% return hurdle. Clearing this hurdle alone does not qualify a stock.",
-          "0 of 5 methods estimate at least 15% upside; 3 must agree. This cushion allows for errors in the estimates."
-        ]
-      },
-      "dispersed": false,
-      "dividend_context": {
-        "basis": "Trailing regular dividends, before tax",
-        "note": "Recorded ex dates in the past 365 days; proxy dates may be used. Specials excluded.",
-        "value": 0.09303621169916435
-      },
-      "dividend_yield": 0.09303621169916435,
-      "driver": {
-        "contribution": 0.29257313449131855,
-        "label": "dividend yield",
-        "signal": "dividend_yield"
-      },
-      "estimate_reliable": true,
-      "fair_base": 92.51727950486466,
-      "fair_high": 101.24405276959094,
-      "fair_low": 62.089869806017504,
-      "filings": [
-        {
-          "period": "FY2025",
-          "published": "2026-05-02",
-          "url": "https://ncbagroup.com/wp-content/uploads/2026/06/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf"
-        },
-        {
-          "period": "H1-2026",
-          "published": "2026-08-30",
-          "url": "https://ncbagroup.com/wp-content/uploads/2026/08/NCBA-Group-H1-2026-Unaudited-Financials.pdf"
-        }
-      ],
-      "latest_period": "FY2025",
-      "model_spread": 1.630605009897746,
-      "model_values": {
-        "earnings_power": 70.18277042337068,
-        "gordon_ddm": 62.089869806017504,
-        "justified_pb": 92.51727950486466,
-        "sector_pb": 99.17294405322103,
-        "sector_pe": 101.24405276959094
-      },
-      "models": 5,
-      "mos": 0.030833197825790082,
-      "name": "NCBA Group",
-      "notices": [],
-      "price": 89.75,
-      "price_date": "2026-12-31",
-      "projection": {
-        "base": 0.14390591505467337,
-        "bear": -0.008331555559692954,
-        "bull": 0.19769495646681096,
-        "cost_drag": 0.012133333333333335,
-        "dividend_yield_net": 0.07515320334261838,
-        "drivers": {
-          "costs": -0.012133333333333335,
-          "dividends": 0.07515320334261838,
-          "growth": 0.07,
-          "repricing": 0.01088604504538817
-        },
-        "years": 3
-      },
-      "rank": 16,
-      "risk": {
-        "factors": [
-          {
-            "detail": "volatility 19%",
-            "level": "Low",
-            "name": "Volatility"
-          },
-          {
-            "detail": "beta 0.81",
-            "level": "Moderate",
-            "name": "Beta"
-          },
-          {
-            "detail": "turnover KES 15.9M a day",
-            "level": "Moderate",
-            "name": "Liquidity"
-          },
-          {
-            "detail": "bear case -0.8% a year",
-            "level": "Moderate",
-            "name": "Downside"
-          },
-          {
-            "detail": "fair value spread 1.6x (62.1 to 101.2)",
-            "level": "Moderate",
-            "name": "Valuation spread"
-          },
-          {
-            "detail": "NPL ratio 10.5%, rising",
-            "level": "Moderate",
-            "name": "Balance sheet"
-          },
-          {
-            "detail": "no profit warning or suspension on file",
-            "level": "Low",
-            "name": "Events"
-          }
-        ],
-        "label": "Moderate",
-        "level": "Moderate",
-        "missing": [],
-        "summary": "Moderate risk: beta 0.81; turnover KES 15.9M a day; bear case -0.8% a year (+2 more)."
-      },
-      "sector": "Banking",
-      "source_url": "https://ncbagroup.com/wp-content/uploads/2026/06/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
-      "ticker": "NCBA",
-      "tier": "Watch",
-      "why": "NCBA (Watch): 3.1% upside to base fair value KES 92.52; base return 14.4% a year beats the 12.64% hurdle. Insufficient valuation cushion. Moderate risk (beta 0.81; turnover KES 15.9M a day)."
     }
   ],
-  "revision": "81e2d34d1dd42284a19f",
+  "revision": "89dcc0e0b5af4e5a16ae",
   "rule": "A stock is marked **Strict checks passed** only when all four stricter checks pass: at least 3 valuation models agree on 15% or more upside (Valuation), the quality gate passes with a score of 0.67 or more (Quality), the liquidity, freshness and history screen passes (Screen), and the base return beats the 12.64% hurdle (Return). Risk level is rated separately from seven factors and never changes the valuation or return thresholds. These flags also require current critical live evidence. Agreement of methods is not a probability of profit.",
   "tbill_net": 0.07636485,
   "top": [
@@ -4544,7 +4544,7 @@
         "roe FY2022-FY2021 printed; FY2020, FY2019 and FY2018 computed as net_income / closing total_equity",
         "cost_to_income computed as operating expenses excluding impairment / operating income in every year"
       ],
-      "composite": -0.4715103429941368,
+      "composite": -0.4902079500002727,
       "conviction": {
         "failed": [
           "Valuation",
@@ -4688,7 +4688,7 @@
       "name": "NCBA Group",
       "notices": [],
       "price": 89.75,
-      "price_date": "2026-12-31",
+      "price_date": "2027-01-01",
       "projection": {
         "base": 0.14390591505467337,
         "bear": -0.008331555559692954,
@@ -4703,7 +4703,7 @@
         },
         "years": 3
       },
-      "rank": 16,
+      "rank": 15,
       "risk": {
         "factors": [
           {
@@ -4717,7 +4717,7 @@
             "name": "Beta"
           },
           {
-            "detail": "turnover KES 15.9M a day",
+            "detail": "turnover KES 15.5M a day",
             "level": "Moderate",
             "name": "Liquidity"
           },
@@ -4745,13 +4745,13 @@
         "label": "Moderate",
         "level": "Moderate",
         "missing": [],
-        "summary": "Moderate risk: beta 0.81; turnover KES 15.9M a day; bear case -0.8% a year (+2 more)."
+        "summary": "Moderate risk: beta 0.81; turnover KES 15.5M a day; bear case -0.8% a year (+2 more)."
       },
       "sector": "Banking",
       "source_url": "https://ncbagroup.com/wp-content/uploads/2026/06/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
       "ticker": "NCBA",
       "tier": "Watch",
-      "why": "NCBA (Watch): 3.1% upside to base fair value KES 92.52; base return 14.4% a year beats the 12.64% hurdle. Insufficient valuation cushion. Moderate risk (beta 0.81; turnover KES 15.9M a day)."
+      "why": "NCBA (Watch): 3.1% upside to base fair value KES 92.52; base return 14.4% a year beats the 12.64% hurdle. Insufficient valuation cushion. Moderate risk (beta 0.81; turnover KES 15.5M a day)."
     }
   ],
   "valued": 16,
