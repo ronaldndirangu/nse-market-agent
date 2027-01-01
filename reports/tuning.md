@@ -2,7 +2,7 @@
 
 > **Not financial advice.** This report is generated automatically from public data and fixed rules. It is not financial advice, an offer, or a recommendation to buy or sell any security. Figures can be wrong or stale. Verify everything against company filings and consult a licensed adviser before investing.
 
-Generated 2026-12-02. Prices through 2026-11-30. 118 reconstructed month starts (first 2017-03-01), 286 candidate weightings.
+Generated 2027-01-01. Prices through 2027-01-01. 119 reconstructed month starts (first 2017-03-01), 286 candidate weightings.
 
 **Keep the current weights. The tuner would pick margin of safety 0.2, quality 0.3, momentum 0.4, dividend yield 0.1 on all matured data, but the evidence does not clear the review gate: at every evaluated horizon, walk-forward selection must have at least 24 out-of-sample windows, beat the current weights' mean rank IC by at least 0.02, win on IC in more than 50% of windows, and earn a higher top-5 excess return.**
 
@@ -18,10 +18,10 @@ The weights change only through a reviewed pull request, and the tuner proposes 
 
 | Horizon | Weights | Windows | Top 5 | Universe (EW) | Excess | Hit rate | Rank IC | Windows won on IC |
 |---|---|---|---|---|---|---|---|---|
-| 3m | current weights | 106 | 6.4% | 4.5% | 2.0% | 53% | +0.186 |  |
-| 3m | walk-forward | 106 | 6.3% | 4.5% | 1.9% | 52% | +0.159 | 43% |
-| 12m | current weights | 97 | 24.5% | 20.2% | 4.3% | 59% | +0.258 |  |
-| 12m | walk-forward | 97 | 24.5% | 20.2% | 4.3% | 59% | +0.255 | 51% |
+| 3m | current weights | 108 | 6.3% | 4.3% | 2.0% | 53% | +0.185 |  |
+| 3m | walk-forward | 108 | 6.2% | 4.3% | 1.9% | 52% | +0.156 | 44% |
+| 12m | current weights | 99 | 24.8% | 20.6% | 4.1% | 59% | +0.249 |  |
+| 12m | walk-forward | 99 | 24.7% | 20.6% | 4.1% | 59% | +0.247 | 52% |
 
 ## Weights chosen over time
 
